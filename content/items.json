@@ -7048,5 +7048,110 @@
     "topics": [
       "research"
     ]
+  },
+  {
+    "id": "arxiv-2611-34575-sage-med",
+    "date": "2026-11-25",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "Sage-Med: מודל רב-מודלי רפואי בן 35 מיליארד פרמטרים (3 מיליארד פעילים) עוקף מודלים פתוחים גדולים ממנו",
+    "titleSrc": "Sage-Med: Scaling Medical Multimodal Intelligence",
+    "summary": "צוות Sage-Med מציג מודל רפואי רב-מודלי (35B פרמטרים, 3B פעילים) שאומן על 322.7 מיליון רשומות מועמדות ונבחן מול 77 מודלים ב-238 משימות קליניות. הממוצע ב-31 בנצ'מרקים ציבוריים הוא 58.26%, לעומת 50.99% ל-Hulu-Med-235B-A22B ו-52.24% ל-Intern-S2-Preview; המחברים מציינים שהוא רק \"מתקרב\" למודל קנייני מוביל. התוצאות מדווחות עצמית, הגרסה מסומנת Preview, והחוקרים מודים שנותרו פערים בהסקה רפואית מורכבת ובזרימות עבודה רב-שלביות.",
+    "url": "https://arxiv.org/abs/2611.34575",
+    "topics": [
+      "foundation-models",
+      "imaging",
+      "research"
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "id": "arxiv-2611-34539-eppc-care",
+    "date": "2026-11-25",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "EPPC-CARE: סימון היררכי של התנהגויות תקשורת בהודעות מאובטחות בין מטופלים לצוות רפואי",
+    "titleSrc": "EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages",
+    "summary": "המחברים בונים מסגרת סימון מדורגת להתנהגויות תקשורת בהודעות פורטל מטופלים, על בסיס 867 הודעות ו-5,516 סימונים. שיפור הממוצע במדד Triplet F1 הוא 2.90 נקודות לעומת EPPC-OASIS, עם תוצאה מיטבית של 64.4%. מדובר בפרפרינט שהציון המוחלט בו עדיין בינוני, ובנתוני הודעות מוסדיים מוגבלים.",
+    "url": "https://arxiv.org/abs/2611.34539",
+    "topics": [
+      "research",
+      "ops"
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "id": "arxiv-2611-34781-brain-tumour-dl-generalisation",
+    "date": "2026-11-25",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "סיווג גידולי מוח ב-MRI: דיוק של 98.4% בוואלידציה פנימית צונח ל-66.2% על מאגר חיצוני",
+    "titleSrc": "Comparative Study of Deep Learning Architectures for Brain Tumour Classification",
+    "summary": "מחקר משווה שש ארכיטקטורות למידה עמוקה לסיווג גידולי מוח ב-MRI. ShuffleNetV2 הגיע ל-98.41% בוואלידציה צולבת לפי קבוצות, אך ירד ל-66.2% על מאגר חיצוני, ו-EfficientNet-B0 הגיע ל-78.4% שם. התוצאה ממחישה את פער ההכללה בין בדיקה פנימית לחיצונית; פרפרינט.",
+    "url": "https://arxiv.org/abs/2611.34781",
+    "topics": [
+      "imaging",
+      "research"
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "id": "arxiv-2611-34008-dosepet",
+    "date": "2026-11-25",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "DosePET: מאגר פתוח של 2,100 מפות מינון קרינה ל-PET/CT",
+    "titleSrc": "DosePET: An Open-Source Dataset with 2100 Radiation Dose Maps for PET/CT",
+    "summary": "המאגר מכיל 2,100 מפות מינון שנוצרו בסימולציית מונטה קרלו: 1,503 בדיקות FDG ו-369 ו-228 בדיקות PSMA משני סוגי חומרים. זמן העיבוד המצטבר היה 1,542.4 שעות. מדובר במשאב לאימון מודלים לחיזוי מינון, ללא הערכה קלינית בתקציר.",
+    "url": "https://arxiv.org/abs/2611.34008",
+    "topics": [
+      "imaging",
+      "research"
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "id": "medrxiv-2026-11-23-feedback-loop-prediction-models",
+    "date": "2026-11-23",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "לולאת משוב במודלי חיזוי קליניים: אי-הכללת הטיפול כמשתנה גורמת לאי-כיול, אך מבלבלים לא-נמדדים עדיין פוגעים בביצועים",
+    "titleSrc": "Effect of a feedback loop on clinical prediction model performance",
+    "summary": "סימולציה מבוססת פרמטרים של חיזוי ומניעה במחלות לב וכלי דם בוחנת מה קורה כשמודל חיזוי משפיע על הטיפול שמשפיע בחזרה על הנתונים. בלי מבלבלים לא-נמדדים, הוספת הטיפול כמשתנה מנבא פותרת את אי-הכיול לחלוטין; עם מבלבלים כאלה הביצועים מידרדרים גם כך. התוצאה מבוססת סימולציה בלבד, ללא נתוני אמת, והפרפרינט לא עבר ביקורת עמיתים.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368745v1",
+    "topics": [
+      "research",
+      "ethics"
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "id": "medrxiv-2026-11-23-sepsis-latent-protocol",
+    "date": "2026-11-23",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "אופטימיזציה של טיפול בספסיס באמצעות הסקת פרוטוקול סמוי: מודל גנרטיבי תואם או עולה על 8 קווי בסיס",
+    "titleSrc": "Optimizing Sepsis Treatment via Latent Protocol Inference",
+    "summary": "המחברים מציגים מודל גנרטיבי (GLPM) שלומד פרוטוקול סמוי מתוך מצב הקבלה ומייצר מסלולי טיפול בהינתן הסתברות הישרדות יעד. על בנצ'מרק ICU-Sepsis (מבוסס MIMIC-III) הוא תואם או עולה על שמונה קווי בסיס בחמישה מאגרים, עם מובהקות מול כולם במאגר הכי הטרוגני. ארבעה מחמשת המאגרים סינתטיים, ללא אימות פרוספקטיבי, והתקציר אינו מדווח גודלי אפקט.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368780v1",
+    "topics": [
+      "research"
+    ],
+    "added": "2026-11-29"
+  },
+  {
+    "id": "moh-sg-healthcare-jobs-skills-training-council",
+    "date": "2026-11-27",
+    "src": "משרד הבריאות סינגפור",
+    "fam": "regulator",
+    "title": "סינגפור מקימה מועצה לכוח אדם בבריאות; כלי AI לניטור וסידור משמרות ממוסגרים כמקדמי שינוי תפקידים",
+    "titleSrc": "New healthcare jobs, skills and training council for workforce transformation",
+    "summary": "משרד הבריאות של סינגפור והאיגוד HSEU מקימים מועצה משותפת של ממשלה, מעסיקים ואיגודים לעיצוב מחדש של תפקידים והכשרת עובדים. כלים כמו ניטור מטופלים מבוסס AI וסידור משמרות חכם נתמכים דרך מענק הדרכה של NTUC, והמועצה תזהה מיומנויות חדשות; הישיבה הראשונה צפויה באפריל 2027. ההודעה אינה כוללת יעדים מספריים או תקציב.",
+    "url": "https://www.moh.gov.sg/newsroom/new-healthcare-jobs--skills--and-training-council-for-workforce-transformation/",
+    "topics": [
+      "national-strategies",
+      "ethics"
+    ],
+    "added": "2026-11-29"
   }
 ]
