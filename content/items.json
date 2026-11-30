@@ -7153,5 +7153,63 @@
       "ethics"
     ],
     "added": "2026-11-29"
+  },
+  {
+    "id": "medrxiv-2026-11-25-meddx-aud-cirrhosis",
+    "date": "2026-11-25",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "MedDx: מודל שפה ללא אימון מזהה הפרעת שימוש באלכוהול בחולי שחמת בהסכמה ברמת רופא כבד",
+    "titleSrc": "MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement",
+    "summary": "מודל שפה פתוח משקלים וללא אימון נבדק על 485 חולים מתוך רישום שחמת באינדיאנה (14,406 חולים) מול סקירת תיקים של מומחים. ההסכמה עם התקן (קאפה) הייתה 0.92 לעומת 0.67 לקוד האבחנה, עם רגישות 98% מול 63%; לפי ההערכה 61% מהחולים עם הפרעה לא קיבלו אבחנה בעת אבחון השחמת. זהו פרפרינט שלא עבר ביקורת עמיתים, וחלק הסייגים מופיע רק בטקסט המלא.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368618v1",
+    "topics": [
+      "research",
+      "ops"
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "id": "medrxiv-2026-11-25-llm-ensemble-screening",
+    "date": "2026-11-25",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "כמה מודלי שפה צריך לסינון כותרות ותקצירים בסקירות שיטתיות? שניים-שלושה מספיקים",
+    "titleSrc": "How many large language models does title-abstract screening need? Theory, two replications and an evaluation at real prevalence",
+    "summary": "אחד-עשר מודלים מארבעה מפתחים הצביעו בעיוור על רשומות מ-13 סקירות; שגיאותיהם היו מתואמות, כך ששמונה מודלים נושאים מידע השקול לכ-1.6 עצמאיים. שלושה מודלים או פחות לכדו 95% מהתועלת האפשרית ב-81%–88% מהחזרות, אך הצנרת פספסה 2 מתוך 96 מחקרים בבנצ'מרק ו-15 מתוך 178 בסקירות 2026 (כ-8.4%). שניים מהכותבים מפתחים את הצנרת הנבדקת, ומדובר בפרפרינט ללא ביקורת עמיתים.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369001v1",
+    "topics": [
+      "research"
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "id": "medrxiv-2026-11-27-human-vs-ai-reproducibility",
+    "date": "2026-11-27",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "סוכני AI משחזרים מחקר תצפיתי באחידות רבה יותר מצוותי אנוש, אך עם ניגוד עניינים",
+    "titleSrc": "Reproducible variability: assessing human vs. AI discordance in attempting to reproduce the same observational study",
+    "summary": "על מאגר תביעות של 35.9 מיליון מטופלים שוחזרה הגדרת עוצר של מחקר על אגוניסטים ל-GLP-1: ההסכמה החציונית (ג'קארד) עם הייחוס הייתה 0.259 להגדרות האנושיות ו-0.450 לסוכני AI שקיבלו את המאמר כפי שפורסם, ו-1.000 כשהמפרט נכתב מחדש ללא סתירות. כל המחברים מועסקים בחברה שמפתחת את מערכת ה-AI הנבדקת, והממצא מבוסס על מקרה אחד ואינו עבר ביקורת עמיתים.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369008v1",
+    "topics": [
+      "research",
+      "ethics"
+    ],
+    "added": "2026-11-30"
+  },
+  {
+    "id": "gosh-hyland-aws-agentic-ai-programme",
+    "date": "2026-11-28",
+    "src": "Business News Today",
+    "fam": "provider",
+    "title": "בית החולים גרייט אורמונד סטריט מפעיל תוכנית AI סוכנית ל-15 חודשים עם Hyland ו-AWS",
+    "summary": "התוכנית ממומנת בידי NHS England, תימשך עד אוקטובר 2027 ותתחיל ביישומים מנהליים: התאמת חשבוניות ספקים ואחזור מדיניות פנימית; הסוכנים לא יקבלו החלטות קליניות, וכל שלב ייבחן רשמית לפני הבא. התקציב, יעדי החיסכון ומדדי הבסיס לא פורסמו, וכתבת המקור היא סיקור משני; פרסום ראשוני של בית החולים לא אותר.",
+    "url": "https://business-news-today.com/hyland-and-aws-target-hospital-automation-as-great-ormond-street-begins-15-month-ai-programme",
+    "topics": [
+      "adoption",
+      "ops"
+    ],
+    "added": "2026-11-30"
   }
 ]
