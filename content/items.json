@@ -7211,5 +7211,95 @@
       "ops"
     ],
     "added": "2026-11-30"
+  },
+  {
+    "id": "jama-netw-open-young-adults-chatbot-mental-health",
+    "date": "2026-11-30",
+    "src": "JAMA Network Open",
+    "fam": "journal",
+    "title": "34% מהצעירים בארה\"ב השתמשו בצ'אטבוט בינה מלאכותית לתמיכה נפשית; השימוש קשור לתסמיני דיכאון וחרדה",
+    "titleSrc": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults",
+    "summary": "סקר חתך של YouGov בקרב 1,500 צעירים בני 18–24 (מאי–יוני 2026): 34.1% דיווחו על שימוש בצ'אטבוט לתמיכה נפשית אי פעם ו-27.0% ב-30 הימים האחרונים. שימוש קשור ליחס סיכויים מותאם של 2.29 לדיכאון ו-1.88 לחרדה, אך לא לפנייה רבה יותר לאיש מקצוע. המחקר חתך, מבוסס דיווח עצמי, ואינו קובע סיבתיות.",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857148",
+    "topics": [
+      "mental",
+      "research"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "arxiv-2611-35227-please-reach-out",
+    "date": "2026-11-25",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "\"Please Reach Out\": מודלי שפה מפנים לעזרה מקצועית פחות כשיש הקשר שיחה או פרסונה",
+    "titleSrc": "\"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures",
+    "summary": "המחברים בנו 840 הנחיות כתובות ידנית המכסות 42 תסמיני דיכאון וחרדה בארבע רמות חומרה, ובחנו 8 מודלי שפה. ההפניות עלו בחדות במעבר מללא תסמינים לתסמינים קלים, אך בהמשך השתנו מאוד בין מודלים; הוספת הקשר שיחתי או פרסונה דמיונית הורידה משמעותית את שיעור ההפניות. זהו טיוטה (v1) שלא עברה ביקורת עמיתים ומוגבלת לדיכאון וחרדה.",
+    "url": "https://arxiv.org/abs/2611.35227",
+    "topics": [
+      "mental",
+      "ethics"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "arxiv-2611-35311-echokepler",
+    "date": "2026-11-25",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "EchoKepler: מערכת סוכנית לפירוש אקו לב מבוסס ראיות",
+    "titleSrc": "An agentic system for automated evidence-grounded echocardiography interpretation",
+    "summary": "המערכת חוזה את זווית הצילום, בוחרת מתוך 24 כלי אבחון ומפיקה דוח. לפי המחברים כלי האבחון עקפו את EchoCLIP ב-9.6% ב-AUROC ממוצע על 24 משימות זיהוי, והגיעו ל-AUROC של 0.958 בחיזוי התוויות ניתוח. ההערכה נעשתה על קוהורטים מ-UW Medicine בלבד, ללא אימות פרוספקטיבי בתקציר.",
+    "url": "https://arxiv.org/abs/2611.35311",
+    "topics": [
+      "imaging",
+      "research"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "arxiv-2611-35773-multi-agent-deferral",
+    "date": "2026-11-26",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "התייעצות רב-סוכנית של מודלי שפה מעלה הסכמה אך מחלישה אותה כסימן לדחיית החלטה בשאלות רפואיות",
+    "titleSrc": "Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering",
+    "summary": "בבדיקת שלושה מודלים פתוחים על MedQA-USMLE ותת-קבוצה של 2,000 שאלות מ-VM14K הווייטנאמי, ה-AUROC לזיהוי תשובות שגויות לפי הסכמת הצבעות ירד מ-62–69 ל-54–57, קרוב למקרה. סוכנים מתנגדים נטו לאמץ את תשובת הרוב המקורית גם כשהיא שגויה. מדובר בטיוטה (v1) על מבחני שאלות, לא על פעילות קלינית.",
+    "url": "https://arxiv.org/abs/2611.35773",
+    "topics": [
+      "research",
+      "ethics"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "statnews-california-ai-doctor-ban-opinion",
+    "date": "2026-11-30",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "מאמר דעה: קליפורניה אוסרת \"רופאי AI\" — מוטב שתלך בדרכה של יוטה",
+    "titleSrc": "California is banning AI doctors. Instead, it should follow Utah's lead",
+    "summary": "הכותב, פרופסור לאתיקה רפואית באוניברסיטת פנסילבניה, מציג את החוק שחתם המושל ניוסום ב-30.9.2026 (תוקף מ-1.1.2027) האוסר על ספקים להשתמש ב-AI לביצוע עצמאי של פעולות קליניות השמורות לבעלי רישיון, וקורא לפיילוטים מוגבלים בסגנון ארגז החול של יוטה. הנתונים מיוטה, כולל חידוש מרשמים בידי Doctronic, קטנים ומדווחים בידי החברה. זהו מאמר דעה ולא דיווח חדשותי.",
+    "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/",
+    "topics": [
+      "policy",
+      "ethics"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "id": "medcitynews-health-systems-legal-challenges-ai-training",
+    "date": "2026-11-30",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "מערכות בריאות מול תביעות על שימוש בהקלטות מטופלים לאימון מודלי AI",
+    "titleSrc": "Health Systems Are Facing Legal Challenges In Training AI Models",
+    "summary": "מטופלת תבעה את Allegheny Health Network ואת Highmark בטענה שהקלטות שיחות על בריאות הנפש והתמכרות שימשו לאימון מערכת של Abridge; תביעה דומה הוגשה באפריל 2026 נגד Sutter Health. אלה טענות בלבד, ללא פסיקה. המאמר הוא טור שנכתב בידי מנכ\"ל חברת תמלול, ולכן ההמלצות בו הן עמדתו.",
+    "url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/",
+    "topics": [
+      "ethics",
+      "ambient"
+    ],
+    "added": "2026-12-01"
   }
 ]
