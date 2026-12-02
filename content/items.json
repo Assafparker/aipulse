@@ -7301,5 +7301,50 @@
       "ambient"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "id": "google-deepmind-cellgemma",
+    "date": "2026-12-01",
+    "src": "Google DeepMind",
+    "fam": "lab",
+    "title": "CellGemma: מודל יסוד פתוח לחיזוי תגובת תאים לטיפולים, לטובת מחקר הסרטן",
+    "titleSrc": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "summary": "גוגל דיפמיינד מציגה מודל פתוח (Apache 2.0, משקולות ב-Hugging Face) מבוסס Gemma 4 E4B, שאומן על יותר מ-564 מיליון מצבי תא ורץ על GPU יחיד. לפי הדיווח, הוא הדגים סריקה וירטואלית של כ-20 אלף גנים ו-15 אלף תרופות, והיה המודל היחיד שעקף את ממוצע האוכלוסייה בכל 32 מבחני הייחוס. הוכחת היתכנות המעבדה נעשתה בקווי תאי סרטן בלוטת התריס בלבד; ההשוואות מבוססות על מחקר של גוגל ושותפיה ולא על הערכה בלתי תלויה, והתוצאות אינן תחזיות קליניות.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "topics": [
+      "foundation-models",
+      "research"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "medcitynews-aidoc-first-read-radiologists-study",
+    "date": "2026-12-01",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "אידוק: רדיולוגים שנעזרו ב-AI להכנת דוחות הגיעו לפחות אי-התאמות קליניות",
+    "titleSrc": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
+    "summary": "הערכה שפרסמה חברת Aidoc על מערכת First Read, שבחנה יותר מ-20 אלף צילומי CT וחזה, מצאה 45% פחות אי-התאמות קליניות משמעותיות ב-CT ו-31% פחות בצילומי חזה; הסכמת הסוקרים עמדה על 97% מול כ-94.5% ב-CT. ההערכה בוצעה בידי החברה עצמה, ללא כתב עת מצוין, והמדד הוא הסכמת סוקרים בהשראת RADPEER ולא אבחנה מאושרת. הכלי עדיין בבדיקה בשבעה ארגוני בריאות, ויש לו הגדרת פורץ דרך של ה-FDA שאינה אישור.",
+    "url": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/",
+    "topics": [
+      "imaging",
+      "adoption"
+    ],
+    "added": "2026-12-02"
+  },
+  {
+    "id": "arxiv-2611-41125-biomedical-evidence-conflicts",
+    "date": "2026-11-30",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "סיווג סתירות בראיות ביו-רפואיות: מאגר ומבחן ייחוס למודלי שפה",
+    "titleSrc": "Biomedical Evidence Conflicts: A Dataset and Benchmark for Multi-Source Question Answering",
+    "summary": "החוקרים בנו מאגר של 88,617 מופעי שאלה-ראיה מתוך 296,348 רשומות PubMed ומבחן ייחוס של 3,602 שאלות מאומתות, ובחנו שמונה מודלי שפה. המודלים הקטינו את חומרת הסתירות; ההסכמה עם ההתייחסות נעה בין 4.10% ל-33.85%, ו-69.16% מהכשלים נבעו מסירוב להתחייב למסקנה מרכזית. זהו פרסום מקדים שלא עבר ביקורת עמיתים, ויכולת החשיבה הכללית של המודל נמצאה חשובה יותר מהתמחות ביו-רפואית.",
+    "url": "https://arxiv.org/abs/2611.41125",
+    "topics": [
+      "research",
+      "ethics"
+    ],
+    "added": "2026-12-02"
   }
 ]
