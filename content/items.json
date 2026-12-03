@@ -7346,5 +7346,110 @@
       "ethics"
     ],
     "added": "2026-12-02"
+  },
+  {
+    "id": "natlawreview-cms-clinical-super-intelligence-roadmap",
+    "date": "2026-11-17",
+    "src": "National Law Review",
+    "fam": "press",
+    "title": "CMS מפרסם מפת דרכים ל\"סופר-אינטליגנציה קלינית\": תשלום מבוסס תוצאות על שירותי בינה מלאכותית",
+    "titleSrc": "CMS Releases Expansive Clinical Super Intelligence Roadmap",
+    "summary": "לפי סקירה משפטית, ב-13 בנובמבר פרסם CMS מפת דרכים לשילוב בינה מלאכותית בבריאות. היא מציעה תשלום מבוסס תוצאות לניהול מחלות כרוניות ולמניעה, בהסתמך על המודלים ACCESS, AHEAD ו-LEAD, מסלול FDA מזורז לכלים בסיכון נמוך וסטנדרט לאומי במקום חוקי מדינות. המסמך מתואר כשאפתני ולא מחייב, ואינו מחייב אימוץ; מקור הסקירה הוא משרד עורכי דין ולא מסמך CMS עצמו.",
+    "url": "https://natlawreview.com/article/cms-releases-expansive-clinical-super-intelligence-roadmap",
+    "topics": [
+      "national-strategies",
+      "policy"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "medcitynews-gosh-agentic-hospital-nhs",
+    "date": "2026-11-30",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "בית החולים גרייט אורמונד בלונדון משיק תוכנית \"בית חולים אגנטי\" בת 15 חודשים עם Hyland ו-AWS",
+    "titleSrc": "How NHS in the UK is Leveraging Agentic AI",
+    "summary": "בית החולים לילדים GOSH (400 מיטות) הכריז על תוכנית ניסיונית לאוטומציה של תהליכי עבודה באמצעות סוכני בינה מלאכותית, בשיתוף Hyland ו-AWS ובמימון NHS England. השלב הראשון מתמקד במשימות לא קליניות: התאמת חשבוניות ספקים ואיתור מדיניות פנימית, וכל שלב מסתיים בבדיקת בטיחות ודיוק. אין עדיין תוצאות, הממצאים הסופיים צפויים באוקטובר 2027 והתואר \"ראשון מסוגו\" לקוח מההכרזה עצמה.",
+    "url": "https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/",
+    "topics": [
+      "adoption",
+      "ops"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "statnews-medical-ai-benchmarks-taxonomy",
+    "date": "2026-12-02",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "מבחני ייחוס לבינה מלאכותית רפואית הם בלגן: חוקרי סטנפורד מציעים טקסונומיה משותפת של משימות",
+    "titleSrc": "Medical AI benchmarks are a mess. Here's what should change",
+    "summary": "במאמר דעה טוענים נייג'ל שאה ושותפו מסטנפורד כי פורסמו ב-2026 לפחות 700 מבחני ייחוס חדשים, ללא מבנה משותף שמאפשר להשוות ביניהם. הם מציעים לתייג כל מבחן למשימות רפואיות קונקרטיות, על בסיס MedHELM (5 קטגוריות, 22 תת-קטגוריות ו-121 משימות), ולהקים קונסורציום ניטרלי. מספר המבחנים מבוסס על ניתוח פנימי שלא אומת, והכותבים פיתחו בעצמם את המסגרת שהם מקדמים.",
+    "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/",
+    "topics": [
+      "research",
+      "ethics"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "statnews-fda-generative-ai-radiology-open-question",
+    "date": "2026-12-01",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "גישת ה-FDA לרגולציה של בינה מלאכותית גנרטיבית ברדיולוגיה נותרה \"שאלה פתוחה\"",
+    "titleSrc": "The FDA's approach to regulating generative AI in radiology remains an 'open question'",
+    "summary": "בכנס RSNA בשיקגו אמרו נציגי FDA כי רוב כלי הבינה המלאכותית ברדיולוגיה נחשבו עד כה בסיכון בינוני ואושרו במסלול 510(k), אך המצב משתנה עם מודלי ראייה-שפה גדולים וכלי טיוטת דוחות. נכון לנובמבר, 76% מ-1,614 המוצרים ברשימת ה-FDA של התקנים מבוססי בינה מלאכותית הם ברדיולוגיה. חלק מהכתבה חסום מאחורי חומת תשלום, ולא נקבע כלל רגולטורי חדש.",
+    "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+    "topics": [
+      "policy",
+      "imaging"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "medicalxpress-nasa-bridgerna-foundation-model",
+    "date": "2026-12-02",
+    "src": "Medical Xpress (NASA)",
+    "fam": "press",
+    "title": "נאס\"א משיקה את BridgeRNA: מודל יסוד פתוח לביטוי גנים שנועד גם למחקר סרטן וניבוי הישרדות",
+    "titleSrc": "NASA launches foundation model to support medical research",
+    "summary": "מדענים בנאס\"א פרסמו מודל יסוד בקוד פתוח שאומן על נתוני ביטוי גנים של אדם ועכבר, כמעט מיליון דגימות. כשהוסתרו 70% מנתוני הגידול ניבא המודל ביטוי גנים בקורלציה של כ-0.90, ובניבוי סיכון הישרדות הוא עקף לפחות שיטה אחת מתוך שתיים ב-21 מתוך 32 סוגי סרטן. התועלת הטיפולית ספקולטיבית, אין אימות קליני וההשוואות אינן מפורטות; הדיווח מבוסס בעיקר על הודעת נאס\"א עצמה.",
+    "url": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html",
+    "topics": [
+      "foundation-models",
+      "research"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "arxiv-2612-01198-neurobiu-medication-insights",
+    "date": "2026-12-01",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "חילוץ תרופות מרשומות קליניות: סימון מקדים בעזרת מודל שפה וסקירת מומחים לצד כימות להקטנת המודל",
+    "titleSrc": "NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes",
+    "summary": "החוקרים השוו אימון על 522 הערות שסומנו ידנית לאימון על סימון מקדים של מודל שפה שנסקר על ידי מומחים, ומצאו F1 של 0.875 מול 0.869 בזיהוי תרופות, ו-0.912 בשילוב. קצב הסימון גבוה פי 3.8, והכימות ל-FP8 הקטין את המודל מ-50.31GB ל-27.03GB ושמר על אי-נחיתות ב-7 מתוך 8 שדות. זהו פרסום מקדים שלא עבר ביקורת עמיתים, עם סט בדיקה קטן של 256 הערות.",
+    "url": "https://arxiv.org/abs/2612.01198",
+    "topics": [
+      "research",
+      "ops"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "id": "arxiv-2612-01547-silent-blending-health-agents",
+    "date": "2026-12-01",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "\"ערבוב שקט\" בסוכני בריאות בין-פרדיגמתיים: חשיפת אי-הסכמה בין רפואה קונבנציונלית, איורוודה וכושר",
+    "titleSrc": "Silent Blending in Cross-Paradigm Health Agents: Paradigm-Aware Retrieval for Disclosing Disagreement Across Allopathic, Ayurvedic and Fitness Knowledge",
+    "summary": "עבודה זו בוחנת האם שליפה מודעת-פרדיגמה מגלה למשתמש כשמקורות רפואיים חלוקים. על 315 שאלות (87 עם אי-הסכמה) ציון הזיהוי עלה מ-45.8 ל-51.7, אך ההבדל אינו מובהק סטטיסטית (p=0.52). שופט ה-LLM הסכים עם הקונצנזוס האנושי חלשות (קאפה 0.30) והתוויות נוצרו בתהליך מבוסס בינה מלאכותית; זהו מאמר סדנה קצר שלא עבר ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.01547",
+    "topics": [
+      "ethics",
+      "research"
+    ],
+    "added": "2026-12-03"
   }
 ]
