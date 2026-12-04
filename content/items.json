@@ -7451,5 +7451,95 @@
       "research"
     ],
     "added": "2026-12-03"
+  },
+  {
+    "id": "google-research-medgemma-2",
+    "date": "2026-12-03",
+    "src": "Google Research",
+    "fam": "lab",
+    "title": "Google משיקה את MedGemma 2: מודל פתוח לבריאות עם קריאה לכלים רפואיים ועיגון במקורות",
+    "titleSrc": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "summary": "MedGemma 2 מבוסס על Gemma 4 ומגיע בשני גדלים: מודל 26B מסוג MoE (4B פעילים לטוקן) לשרתי בתי חולים, וגרסת E4B לנייד ולעבודה לא מקוונת. לפי גוגל, בבדיקות פנימיות ובמבחני EHR וירטואליים הוא משפר את הדיוק ב-MedCalc-Bench-Verified ב-10% (26B) וב-56% (E4B) ואת ה-F1 ב-AgentEHR ב-31% לעומת Gemma 4. המשקלות זמינים ב-Hugging Face וב-Model Garden; גוגל מדגישה שהמודל אינו מיועד לאבחון או לטיפול והביצועים אינם מוכיחים בטיחות.",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "topics": [
+      "foundation-models",
+      "ops"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "medrxiv-aphp-open-weight-llm-neurology-cohorts",
+    "date": "2026-12-03",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "מודלי שפה פתוחים מזהים מחלות נוירולוגיות מתוך רשומות בבסיס הנתונים של בתי החולים בפריז",
+    "titleSrc": "Open-weight language models for patient-level identification of neurological diseases from clinical notes across a multi-hospital data warehouse: a development, validation and population-scale study",
+    "summary": "מחקר מקדים על בסיס 143,900 מועמדים ממחסן הנתונים של AP-HP בדק שבע תצורות של מודלים פתוחים שהופעלו מקומית. הדיוק מול קלינאי היה 89.8–95.0% על 738 תיקים מאומתים, ובמקרים ברורים 96.0–97.1%, אך 55.8–75.0% בלבד בשאר המקרים. המודל Gemma 4 31B איתר בקנה מידה אוכלוסייתי, בין היתר, 32,180 חולי פרקינסון ו-19,415 חולי טרשת נפוצה, כשבין 15.5% ל-46.4% מהם ללא קוד ICD-10 מתאים. זהו פרה-פרינט שטרם עבר ביקורת עמיתים.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369365v1",
+    "topics": [
+      "research",
+      "foundation-models"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "medrxiv-ambient-scribes-ed-histories-stanford-mayo",
+    "date": "2026-11-30",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "סופרי AI בחדר מיון משנים את אופן ניסוח האנמנזה: \"מדווח שאין\" במקום \"מכחיש\"",
+    "titleSrc": "Whose Voice Is the History? Ambient AI Scribes and the Framing of Emergency Department Histories",
+    "summary": "מחקר רטרוספקטיבי במיון של סטנפורד ניתח 107,742 אנמנזות של 122 רופאים, מהן 10,120 עם תרומת AI. הביטוי \"reports no\" הופיע ב-63.4% מהאנמנזות עם AI לעומת 2.2% בלי, ו-\"denies\" ב-15.5% לעומת 48.9%; כ-90% מהנוסחים של הטיוטה נשמרו בנוטה החתומה. הממצא שוחזר בחלקו במאיו קליניק (150 רופאים) עם סופרים אחרים, אך בעוצמה נמוכה יותר. זהו פרה-פרינט, והמחקר מצביע על שינוי בניסוח ולא על נזק קליני מוכח.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369324v1",
+    "topics": [
+      "ambient",
+      "ethics"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "medrxiv-dual-rag-colonoscopy-multi-agent-llm",
+    "date": "2026-11-30",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "מסגרת Dual-RAG רב-סוכנית משפרת פרשנות של קולונוסקופיה בחמישה מודלי שפה מולטימודליים",
+    "titleSrc": "Artificial intelligence based multi agent multimodal large language model decision support with intra-patient retrieval for patient-level colonoscopy interpretation: a retrospective two-centre evaluation",
+    "summary": "בבדיקה רטרוספקטיבית בשני מרכזים (641 מטופלים, תת-קבוצה של 200 מקרים שדורגה בעיוור על ידי שלושה גסטרואנטרולוגים) הגיעה המסגרת ל-F1 של 0.578 מול 0.179 בסוכן יחיד, וה-recall עלה ל-0.590 מול 0.196. התוצאות עקביות בחמישה מודלים, בהם GPT-5.2, Claude Sonnet 4.6 ו-Gemini 3.1 Pro. זהו פרה-פרינט רטרוספקטיבי שנבדק מול דוחות פתולוגיה, ולא בשימוש קליני חי.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369325v1",
+    "topics": [
+      "imaging",
+      "research"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "statnews-hospital-generative-ai-use-explodes",
+    "date": "2026-12-03",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "STAT: השימוש של בתי חולים בבינה מלאכותית גנרטיבית מזנק, בהובלת סופרים וכלי חיוב",
+    "titleSrc": "Hospital use of generative AI explodes, data show",
+    "summary": "לפי ניוזלטר Health Tech של STAT, כלי תיעוד (scribes) וכלי חיוב הם המניעים העיקריים לאימוץ בינה מלאכותית גנרטיבית בבתי חולים. הכתבה מבוססת על נתונים ש-STAT מפרסמת ב-Generative AI Tracker שלה. המאמר מאחורי חומת תשלום (STAT+), ולכן לא ניתן היה לאמת את שיעורי האימוץ המדויקים.",
+    "url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+    "topics": [
+      "adoption",
+      "ambient",
+      "ops"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "id": "medcitynews-carrot-good-answers-pregnancy-ai-agent",
+    "date": "2026-12-01",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "Carrot משיקה את Good Answers: סוכן בינה מלאכותית להריון ולתקופה שלאחר הלידה",
+    "titleSrc": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
+    "summary": "הסוכן עונה על שאלות בריאות על בסיס הנחיות קליניות ומחקרים שפורסמו, ומצרף לכל תשובה תווית עוצמת ראיות, ציטוטים והערה על מגבלות המחקר; במקרים דחופים הוא מפנה לטיפול מיידי. לפי נתוני החברה, 59% מהשאלות נשאלו מחוץ לשעות העבודה ו-34% מהמשתמשים השתמשו בו להכנת שאלות לביקור אצל רופא הנשים. הנתונים ראשוניים ומדווחים על ידי החברה, ללא גודל מדגם או אימות עצמאי.",
+    "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+    "topics": [
+      "adoption"
+    ],
+    "added": "2026-12-04"
   }
 ]
