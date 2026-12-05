@@ -7541,5 +7541,65 @@
       "adoption"
     ],
     "added": "2026-12-04"
+  },
+  {
+    "id": "arxiv-us-triage-bench-llm-unsafe-advice",
+    "date": "2026-12-02",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "US Triage Bench: מודלי שפה מובילים נותנים עצה לא בטוחה ב-20%–45% משיחות הטריאז׳ המדומות",
+    "titleSrc": "US Triage Bench: Models Answer the Question Asked and Miss the One That Matters",
+    "summary": "מאמר מקדים בחן 4,500 שיחות על בסיס 50 תרחישי מטופל מדומים שנבדקו בידי שני רופאי מיון. בהנחיה בת שורה אחת, מודלי הדגל של ארבע מעבדות נתנו עצה לא בטוחה ב-20%–45% מהשיחות, וטיפלו נכון ב-34%–69% מהמטופלים שנזקקו לטיפול באותו יום; הנחיה שמסבירה את המשימה העלתה את שיעור המעבר ל-76%–96%. המטופלים מדומים, שמות המודלים לא פורסמו בתקציר, המקרים אינם משוחררים והעבודה טרם עברה ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.04587",
+    "topics": [
+      "research",
+      "ethics"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "arxiv-german-thoracic-ct-reports-llm-vs-encoders",
+    "date": "2026-12-03",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "סיווג פרטי של דוחות CT חזה בגרמנית: GPT-OSS 120B מול מקודדים מכווננים",
+    "titleSrc": "Privacy-Preserving Classification of German Thoracic CT Reports Under Resource Constraints Using Large Language Models and Fine-Tuned Encoders",
+    "summary": "המחקר השווה מודלי שפה מקומיים למקודדי ModernBERT מכווננים בסיווג דוחות CT חזה בגרמנית, כשהנתונים נשארים בתוך בית החולים. GPT-OSS 120B עם הנחיה מבוססת כללים הגיע ל-F1 מאקרו של 0.96 במבחן הפנימי ו-0.98 על 1,000 דוחות CT-RATE באנגלית, ואילו המקודד BioClinical-ModernBERT ירד ל-0.51 במבחן החיצוני. התוצאה נשענת על מדד מקורב לדחיפות קלינית שהוגדר בידי רדיולוגים, הבדיקה רטרוספקטיבית והמאמר טרם עבר ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.05382",
+    "topics": [
+      "imaging",
+      "research"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "arxiv-qure-vl-long-tail-radiology-report-generation",
+    "date": "2026-12-03",
+    "src": "arXiv (cs.AI)",
+    "fam": "preprint",
+    "title": "Qure-VL: מודל קטן של 2.7 מיליארד פרמטרים להפקת דוחות צילום חזה עם יותר מ-100 ממצאים",
+    "titleSrc": "Qure-VL: Long-Tail Automated Radiology Report Generation",
+    "summary": "המודל, שנבנה על Qwen3.5-2B ואומן על 10.62 מיליון שיחות, מכסה יותר מ-100 מושגי ממצא ומשיג AUROC מאקרו של 0.887 על 32 ממצאים ו-CheXbert micro-F1 של 0.539, שיפור של 0.011 על פני המודל הסגור החזק ביותר שנבדק. ההערכה נעשתה על מחזור רטרוספקטיבי של 31,000 צילומים המועשר בממצאים נדירים, התקציר אינו מזכיר אימות חיצוני, ושיפורי הרגישות מדווחים על נקודת ביניים של האימון ולא על המודל הסופי.",
+    "url": "https://arxiv.org/abs/2612.04873",
+    "topics": [
+      "imaging",
+      "research"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "id": "singapore-moh-tan-kiat-how-rethinking-ai-for-medicine",
+    "date": "2026-12-04",
+    "src": "Singapore Ministry of Health",
+    "fam": "regulator",
+    "title": "סינגפור: שר המדינה הבכיר מציב קו מדיניות — לתכנן קודם את תפקיד האדם, ורק אחר כך את מקום ה-AI ברפואה",
+    "titleSrc": "Speech by Mr Tan Kiat How, Senior Minister of State, Ministry of Digital Development and Information & Ministry of Health, at the 2nd International AI in Medicine Conference",
+    "summary": "בנאום בכנס AI in Medicine הבינלאומי השני קבע טאן קיאט האו שלושה צירים: שילוב קלינאים, חוקרים ואתיקנים כבר משלב הפיתוח, תכנון תפקיד האדם לפני בחירת מקום ה-AI (״אדם בלולאה״ אינו מספיק), ושמירה על הלמידה שמפתחת שיקול דעת בעת אוטומציה של משימות שגרה. הוא הזכיר את תוכנית C-AIM ופרויקט LEMon-AID לניתוח דיבור בסיכון לפסיכוזה, וכלי AI בבית החולים NUHS שמפחיתים עומס תיעוד על אחיות. זהו נאום כיוון ולא תוכנית מחייבת: לא פורסמו בו תקציב, יעדים או לוחות זמנים.",
+    "url": "https://www.moh.gov.sg/newsroom/speech-by-mr-tan-kiat-how--senior-minister-of-state--ministry-of-digital-development-and-information---ministry-of-health--at-the-2nd-international-ai-in-medicine-conference--4-december-2026/",
+    "topics": [
+      "national-strategies",
+      "ethics"
+    ],
+    "added": "2026-12-05"
   }
 ]
