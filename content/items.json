@@ -7601,5 +7601,63 @@
       "ethics"
     ],
     "added": "2026-12-05"
+  },
+  {
+    "id": "topol-math-cs-upended-is-medicine-vulnerable",
+    "date": "2026-12-05",
+    "src": "Ground Truths (Eric Topol)",
+    "fam": "people",
+    "title": "טופול: מתמטיקה ומדעי המחשב זעזעו מה-AI — האם הרפואה הבאה בתור?",
+    "titleSrc": "Math and Computer Science Have Been Upended. Is Medicine Vulnerable?",
+    "summary": "אריק טופול, בעקבות שיחה עם המתמטיקאי סטיבן סטרוגץ, שואל אם התפנית המהירה שה-AI חולל במתמטיקה ובקריפטוגרפיה צפויה להגיע גם לרפואה. כדוגמה הוא מביא את רג'ינה ברזילי מ-MIT, שפיתחה למידה עמוקה על כ-250 אלף ממוגרפיות לחיזוי סיכון לסרטן שד ב-5 השנים הבאות, וטוען שהמוצר המסחרי שנוצר ממנה כמעט אינו בשימוש. זהו מאמר דעה ולא מחקר, ואין בו נתוני ביצועים חדשים.",
+    "url": "https://erictopol.substack.com/p/math-and-computer-science-have-been",
+    "topics": [
+      "ethics",
+      "research"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "arxiv-pharmkgpt-kg-rag-alzheimers-delirium",
+    "date": "2026-12-03",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "PharmkGPT: מסגרת RAG מבוססת גרף ידע מגיעה ל-95.6% דיוק בשאלות ביו-רפואיות על אלצהיימר ודליריום",
+    "titleSrc": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
+    "summary": "החוקרים בנו גרפי ידע מ-284,698 תקצירי PubMed (61,356 ישויות, כ-1.42 מיליון קשרים) וחיברו אותם לשליפה עבור מודל שפה. על בנצ'מרק של 1,045 שאלות המערכת הגיעה ל-95.62% דיוק, לעומת 88.38% ל-HippoRAG2 ו-81.91% למודל המקומי הטוב ביותר (Gemma3-27B). זהו פרפרינט שלא עבר ביקורת עמיתים, והמבחן הוא על שאלות מחקר ביולוגי ולא על החלטות קליניות.",
+    "url": "https://arxiv.org/abs/2612.05509",
+    "topics": [
+      "research"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "arxiv-multilingual-alzheimers-continuum-linguistic-features-vs-finetuned",
+    "date": "2026-12-03",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "סיווג רב-לשוני של רצף אלצהיימר מתיאורי תמונה: כוונון מודלים מנצח מאפיינים לשוניים",
+    "titleSrc": "Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models",
+    "summary": "המחקר איחד 1,019 תמלולי תיאור תמונה באנגלית, סינית ויוונית כדי להבחין בין בריאים, ליקוי קוגניטיבי קל ואלצהיימר סביר. צינור מבוסס מאפיינים לשוניים הגיע ל-macro-F1 של 0.568, כוונון רגיל של XLM-RoBERTa-base ל-0.700 וכוונון מבוסס פרומפט של mBERT ל-0.705 (הפער בין השניים זניח). הביצועים והקשרים בין מאפיינים לתוצאה השתנו בין שפות ומאגרים, ולכן ההכללה מוגבלת; זהו פרפרינט.",
+    "url": "https://arxiv.org/abs/2612.06063",
+    "topics": [
+      "research"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "id": "medcitynews-ambience-care-orchestration-interview",
+    "date": "2026-12-02",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "Ambience Healthcare מנסה לעבור מתיעוד אמביינטי ל\"תזמור טיפול\" — ראיון עם המנכ\"ל",
+    "titleSrc": "Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Couldn't?",
+    "summary": "ראיון עם ניקיל בודומה מתאר את המעבר של Ambience מתיעוד אמביינטי לכלי תזמור באשפוז (חיזוי מועד שחרור) שהוכרזו ב-17 בנובמבר. לפי Ardent Health, קלינאים משתמשים במערכת ב-87% מהביקורים האמבולטוריים לעומת בנצ'מרק של כ-40–45%, והדו\"ח של Menlo Ventures מאוקטובר 2025 העריך לאמביינט נתח של 13% מהשוק. רוב הנתונים מגיעים מהחברה ומלקוחה, לא אומתו באופן עצמאי, ולא דווחו תוצאי בטיחות למוצר האשפוז.",
+    "url": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
+    "topics": [
+      "ambient",
+      "ops"
+    ],
+    "added": "2026-12-06"
   }
 ]
