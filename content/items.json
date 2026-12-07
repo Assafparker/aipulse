@@ -7659,5 +7659,65 @@
       "ops"
     ],
     "added": "2026-12-06"
+  },
+  {
+    "id": "arxiv-llm-clinical-guidelines-temporal-abstraction-therapy-planning",
+    "date": "2026-12-03",
+    "added": "2026-12-07",
+    "src": "arXiv (cs.AI)",
+    "fam": "preprint",
+    "title": "מודלי שפה מחלצים ידע טיפולי פורמלי מהנחיות קליניות חופשיות — קבוצה ישראלית מדווחת על שלמות של עד 94.7%",
+    "titleSrc": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+    "summary": "המחקר (נבו לוי ויובל שחר) בחן חילוץ ידע של הפשטה זמנית ותכנון טיפול משתי הנחיות קליניות (פרוטוקול פרפור פרוזדורים והנחיית רעלת היריון) בעזרת GPT-5.4 mini ו-Gemini 3.7 Flash. שלמות הידע הממוצעת הייתה 73.9% בחילוץ ישיר ו-85.5% בחילוץ לפי סוגים אונטולוגיים; צינור משולב העלה את השלמות בהנחיית רעלת ההיריון מ-82.3% ל-94.7% עם GPT-5.4 mini, במחיר גבוה יותר ועם ירידה בנכונות המבנית. ההערכה כוללת שתי הנחיות ושני מודלים בלבד, והכותבים עצמם קובעים שנדרשת בדיקת מומחה; זהו פרפרינט.",
+    "url": "https://arxiv.org/abs/2612.06494",
+    "topics": [
+      "research",
+      "israel"
+    ]
+  },
+  {
+    "id": "arxiv-bryce-bayesian-vs-medgemma-oncology-decisions",
+    "date": "2026-12-03",
+    "added": "2026-12-07",
+    "src": "arXiv (cs.AI)",
+    "fam": "preprint",
+    "title": "מודל בייסיאני מול MedGemma בהחלטות קליניות באונקולוגיה: המודל הכללי נוטה לטפל יותר ולעלות יותר",
+    "titleSrc": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+    "summary": "המחקר משווה את מודל BRYCE הבייסיאני ל-MedGemma בחיזוי תוצאים ובהחלטות טיפול על נתוני TCGA: MedGemma פחות מדויק בכ-0.05 ב-AUC וב-C-index. ב-ccRCC המליץ MedGemma על פמברוליזומאב אדג'ובנטי ל-78% מהחולים לעומת 30% ב-BRYCE, ובגליובלסטומה נתן כימוקרינה קצרה ל-99% לעומת 26%, ובחירות המודלים שלו עלו כ-19.6 אלף דולר יותר לחולה ב-ccRCC. ההיקף מצומצם (שני סרטנים, שתי החלטות, מאגר אחד) וגודלי המדגם לא צוינו בתקציר; זהו פרפרינט.",
+    "url": "https://arxiv.org/abs/2612.06564",
+    "topics": [
+      "research",
+      "foundation-models"
+    ]
+  },
+  {
+    "id": "medcitynews-infinitus-ceo-prior-authorization-voice-ai",
+    "date": "2026-12-01",
+    "added": "2026-12-07",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "מנכ\"ל Infinitus: סוכני קול מבוססי AI יקצרו את חסמי ההרשאה המוקדמת עד תחילת הטיפול התרופתי",
+    "titleSrc": "Infinitus Systems CEO Shares Vision for AI to Reduce Prior Authorization Obstacles to Get Prescription Drugs to Patients",
+    "summary": "בראיון שהוקלט ב-HLTH 2026 מספר אנקיט ג'יין כי סוכני הקול של Infinitus, המבצעים שיחות טלפון מורכבות מול מבטחים, משמשים גם בבסיס OpenAI for Healthcare ו-Gemini for Healthcare של גוגל. לדבריו לקוח אחד קיצר ב-66% את הזמן מהמרשם להתחלת הטיפול, ובחברה אחרת רק 17% מהמרשמים מקבלים הרשאה ו-50% אינם מתחילים טיפול. כל הנתונים הם של המנכ\"ל, ללא מתודולוגיה, ובלי שמות לקוחות או אימות עצמאי.",
+    "url": "https://medcitynews.com/2026/12/infinitus-systems-ceo-shares-vision-for-ai-to-reduce-prior-authorization-obstacles-to-get-prescription-drugs-to-patients/",
+    "topics": [
+      "ops",
+      "adoption"
+    ]
+  },
+  {
+    "id": "france-health-data-hub-datae-13-projects-hospital-data-warehouses",
+    "date": "2026-12-01",
+    "added": "2026-12-07",
+    "src": "Health Data Hub (צרפת)",
+    "fam": "regulator",
+    "title": "צרפת: 13 פרויקטים זכו בקול הקורא DAtAE לשימוש חוזר במחסני נתונים של בתי חולים, בהיקף 3.5 מיליון אירו",
+    "titleSrc": "DAtAE : 13 projets lauréats pour valoriser le potentiel des entrepôts de données de santé hospitaliers",
+    "summary": "במהדורה השלישית של הקול הקורא, שמפעילה ה-Health Data Hub מטעם DGRINES, נבחרו 13 פרויקטים מ-AP-HP וממרכזים רפואיים אוניברסיטאיים נוספים, בתקציב של 3.5 מיליון אירו. המחקרים עוסקים בין השאר בשבץ, שחמת, אסתמה וסרטן כבד, וליווי הצוותים יתבצע בפלטפורמת SIRANo; בשתי המהדורות הראשונות נבחרו 30 פרויקטים. מדובר בתשתית נתונים ולא ב-AI כשלעצמה: רק פרויקט אחד מזכיר במפורש למידת מכונה.",
+    "url": "https://www.health-data-hub.fr/actualites/datae-13-projets-laureats-pour-valoriser-le-potentiel-des-entrepots-de-donnees-de-sante",
+    "topics": [
+      "national-strategies",
+      "research"
+    ]
   }
 ]
