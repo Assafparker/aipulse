@@ -7719,5 +7719,95 @@
       "national-strategies",
       "research"
     ]
+  },
+  {
+    "id": "facs-acs-openevidence-surgical-guidance-point-of-care",
+    "date": "2026-12-01",
+    "added": "2026-12-08",
+    "src": "ACS Brief (American College of Surgeons)",
+    "fam": "press",
+    "title": "הקולג' האמריקאי לכירורגים משלב את הנחיות הניתוח שלו בפלטפורמת ה-AI הקלינית OpenEvidence",
+    "titleSrc": "ACS and OpenEvidence Collaborate to Bring Surgical Guidance to the Point of Care",
+    "summary": "ה-ACS ו-OpenEvidence הודיעו על שיתוף פעולה שבו הנחיות איכות הטראומה, Optimal Resources for Cancer Care, רשימות Strong for Surgery וחומרי הכשרה יופיעו בתשובות הפלטפורמה כשהם רלוונטיים, עם ציטוט וקישור למקור. תקצירי הקונגרס השנתי של ה-ACS יהיו זמינים עד 12 חודשים אחרי כל כנס. מדובר בהודעת שיתוף פעולה בלבד, ללא נתוני שימוש או תוצאות; מנכ\"לית ה-ACS הדגישה שגישה לראיות היא רק צעד ראשון והכירורג נשאר אחראי להחלטה.",
+    "url": "https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/december-1-2026-issue/acs-and-openevidence-collaborate-to-bring-surgical-guidance-to-the-point-of-care/",
+    "topics": [
+      "foundation-models",
+      "adoption"
+    ]
+  },
+  {
+    "id": "healthit-gov-hospital-interoperability-progress-frictions",
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "src": "ASTP/ONC (HealthIT.gov)",
+    "fam": "regulator",
+    "title": "ASTP/ONC: הממוצע באינדקס האינטרופרביליות של בתי חולים בארה\"ב עלה ל-74 מתוך 100, אך רק 57% אומרים שהמידע משמש בנקודת הטיפול",
+    "titleSrc": "Hospital Interoperability: Promising Progress and Familiar Frictions",
+    "summary": "לפי סקר ה-IT של AHA לשנת 2025, בתי חולים קיבלו בממוצע 74 מתוך 100 באינדקס הליבה לעומת 56 ב-2021, וכ-95% מדווחים על שליחה, קבלה ושאילתה של מידע חיצוני. כ-80% משלבים מידע חיצוני ב-EHR ללא מאמץ ידני, נתון שלא השתנה מאז 2021; 35% עדיין משתמשים בפקס לקבלת מידע, ורק 57% אומרים שהספקים משתמשים במידע בנקודת הטיפול. אינדקס החיכוך עלה מעט ל-32 (מ-30), והחילופין מול טיפול ארוך טווח ובריאות הנפש דל יותר.",
+    "url": "https://healthit.gov/blog/interoperability/hospital-interoperability-promising-progress-and-familiar-frictions/",
+    "topics": [
+      "interop",
+      "adoption"
+    ]
+  },
+  {
+    "id": "arxiv-rashomon-effect-clinical-evidence-appraisal-llms",
+    "date": "2026-12-03",
+    "added": "2026-12-08",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "אפקט רשומון בהערכת ראיות קליניות: מודלי שפה שמגיעים לאותה אבחנה נכונה מדרגים את הממצאים אחרת",
+    "titleSrc": "Same Diagnosis, Different Evidence Maps: A 'Rashomon Effect' in Clinical Evidence Appraisal",
+    "summary": "המחקר משווה שמונה מודלי שפה על שאלות אבחנה מ-MedQA ו-MedMCQA ובונה מפות ראיות בסגנון Script Concordance Test. גם כשזוגות מודלים ענו נכון, הם נבדלו בהערכת הרלוונטיות, העוצמה והספציפיות האבחנתית של כל ממצא, והסרת ממצאים תומכים פגעה בדיוק יותר מהסרת ממצאים ניטרליים. זהו פרה-פרינט שטרם עבר ביקורת עמיתים, ומסקנתו שתשובה נכונה משותפת אינה מעידה על פרשנות קלינית משותפת.",
+    "url": "https://arxiv.org/abs/2612.06563",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-emotion-steering-llm-virtual-patients",
+    "date": "2026-12-03",
+    "added": "2026-12-08",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "הכוונת רגשות במטופלים וירטואליים מבוססי מודלי שפה: הזרקת וקטורים משפרת התאמה רגשית אך פוגעת בנאמנות הקלינית",
+    "titleSrc": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+    "summary": "המחקר בוחן הכוונה של פחד, עצב וכעס במטופלים וירטואליים בשיחות לקיחת anamnesis נשימתית, על 927 תורות של קלינאים, בעיקר עם Qwen2.5-7B. הזרקת וקטורים הגיעה להתאמה רגשית של 51.4% מול 34.8% לאסטרטגיית הנחיה הטובה ביותר, אך הציגה נאמנות קלינית נמוכה מקו הבסיס; בפחד ובכעס דווקא הנחיית few-shot הבחינה טוב יותר בין עוצמות. הערכה נעשתה בידי GPT-5 ומדובר בפרה-פרינט ללא ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.06575",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-stable-factor-alignment-mental-health-user-simulation",
+    "date": "2026-12-04",
+    "added": "2026-12-08",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "סימולציית משתמשים בבריאות הנפש: יישור גורמים יציבים במקום דמיון משטחי לתשובה בודדת בייעוץ",
+    "titleSrc": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation",
+    "summary": "המאמר מציע שיטת Stable Factor Alignment המזהה גורמי תגובה חוזרים בקורפוס ייעוץ סיני ומשתמשת בהם לדירוג תשובות ולאופטימיזציית העדפות. בהערכת מודל-שופט היא קיבלה את הציון הגבוה ביותר בתגובתיות ובהימנעות מחזרתיות בשיחות רב-תורניות, אך מדדי דמיון טקסטואלי וספציפיות העדיפו מערכות אחרות. התקציר אינו כולל מספרים, והמחקר אינו נבדק על מטופלים אמיתיים.",
+    "url": "https://arxiv.org/abs/2612.07594",
+    "topics": [
+      "mental",
+      "research"
+    ]
+  },
+  {
+    "id": "arxiv-jev-medical-system-one-model-medical-mcq",
+    "date": "2026-12-04",
+    "added": "2026-12-08",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "Jev-Medical: מודל \"מערכת 1\" מגיע ל-85%–90% בשאלות רב-ברירה רפואיות, אך קורס כשהתשובה הנכונה מוחלפת ב\"כל התשובות האחרות שגויות\"",
+    "titleSrc": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
+    "summary": "המודל Jev קיבל 84.9%–90.2% ב-MedMCQA, MedQA ו-GAPS-NSCLC-preview, וערבוב סדר האפשרויות כמעט לא השפיע. החלפת התשובה הנכונה ב\"כל שאר האפשרויות שגויות\" הורידה את דיוקו ב-27–35 נקודות אחוז בשתי קבוצות MedQA, וגם GPT-4o ומודלים נוספים ירדו. בתרחישי סרטן ריאה (69 תרחישים) דירג לפחות אפשרות ייחוס אחת ראשונה ב-93% מהניסויים עם 20 מועמדות; פרה-פרינט, ומבחני רב-ברירה אינם מעידים על ביצועים קליניים.",
+    "url": "https://arxiv.org/abs/2612.07479",
+    "topics": [
+      "research",
+      "foundation-models"
+    ]
   }
 ]
