@@ -7809,5 +7809,80 @@
       "research",
       "foundation-models"
     ]
+  },
+  {
+    "id": "openevidence-enterprise-ehr-integration-every-us-health-system",
+    "date": "2026-12-03",
+    "added": "2026-12-09",
+    "src": "OpenEvidence",
+    "fam": "press",
+    "title": "OpenEvidence Enterprise: שילוב בתיק הרפואי האלקטרוני ללא עלות רישוי או אינטגרציה לכל מערכת בריאות בארה״ב",
+    "titleSrc": "OpenEvidence Expands Enterprise Deployment and EHR Integration to Every U.S. Health System and Practice",
+    "summary": "OpenEvidence הודיעה שהגרסה הארגונית שלה עובדת עם כל מערכת EHR מוסמכת וזמינה לכל מערכת בריאות ומרפאה בארה״ב בלי דמי רישוי או אינטגרציה; היא מוסיפה לתשובות המבוססות ראיות הקשר מהתיק ומפרוטוקולים מקומיים. החברה מציינת שותפות עם יותר מ-500 מערכות וקבוצות, ושישה חודשים אחרי ההשקה למעלה מ-60% מהשאילתות בסידרס-סיניי נשענו על הקשר מהתיק. הנתונים הם של החברה עצמה ולא אומתו באופן עצמאי, ואין עדיין הוכחה לתועלת קלינית.",
+    "url": "https://www.openevidence.com/announcements/openevidence-expands-enterprise-deployment-and-ehr-integration-to-every-us-health-system-and-practice",
+    "topics": [
+      "foundation-models",
+      "adoption",
+      "interop"
+    ]
+  },
+  {
+    "id": "ecri-fda-cdrh-contract-real-world-surveillance-ai-devices",
+    "date": "2026-12-03",
+    "added": "2026-12-09",
+    "src": "ECRI",
+    "fam": "regulator",
+    "title": "ה-FDA מקצה ל-ECRI חוזה להקמת מערכת מעקב אחר ביצועי מכשירים רפואיים מבוססי AI בשימוש אמיתי",
+    "titleSrc": "FDA awards ECRI contract to monitor real-world performance of AI-enabled medical devices",
+    "summary": "מרכז המכשירים של ה-FDA (CDRH) העניק לארגון ECRI חוזה לבניית מערכת מעקב אחר ביצועים בשטח של מכשירים מבוססי AI, ולהערכות עצמאיות הכוללות בדיקות מעבדה. ה-FDA אישר עד כה יותר מ-1,600 מכשירים כאלה; ECRI תקים קבוצה מייעצת של בתי חולים בארה״ב ותנתח 12 חודשי נתוני ביצועים, והכלי והדוחות יפורסמו לציבור. ערך החוזה ולוח הזמנים להשקת הדשבורדים לא פורסמו, וגיוס בתי החולים נמשך עד מרץ 2027.",
+    "url": "https://home.ecri.org/blogs/ecri-news/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices",
+    "topics": [
+      "policy",
+      "ethics"
+    ]
+  },
+  {
+    "id": "cambridge-radar-ai-kidney-cancer-screening-ct-nature-health",
+    "date": "2026-12-04",
+    "added": "2026-12-09",
+    "src": "University of Cambridge / Nature Health",
+    "fam": "journal",
+    "title": "RADAR: כלי AI מקיימברידג' זיהה את כל 13 סרטני הכליה המאושרים בניסוי סקירה בבריטניה",
+    "titleSrc": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
+    "summary": "מודל הלמידה העמוקה RADAR אומן על כ-1,300 סריקות CT ונבדק רטרוספקטיבית על כמעט 4,000 משתתפים בניסוי הסקירה Yorkshire Kidney Screening; הוא זיהה את כל 13 הסרטנים המאושרים. הוא החמיץ 4 מתוך 8 נגעים שנדרש מעקב אחריהם, כולם עד 18 מ״מ. החיסכון המוערך של כ-44% בעלויות וכ-29% בחשיפה לקרינה מבוסס על סימולציות; המדגם קטן והחוקרים מדגישים שנדרש אימות נוסף לפני שימוש שגרתי.",
+    "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+    "topics": [
+      "imaging",
+      "research"
+    ]
+  },
+  {
+    "id": "humana-ochsner-ai-prior-authorization-pilot-epic-cohere",
+    "date": "2026-12-03",
+    "added": "2026-12-09",
+    "src": "Healthcare Dive",
+    "fam": "press",
+    "title": "Humana ו-Ochsner משיקות פיילוט לאישורים מוקדמים בסיוע AI עם Epic ו-Cohere Health",
+    "summary": "במסגרת הפיילוט, AI בתוך ה-Epic של Ochsner (47 בתי חולים, יותר מ-370 אתרי אשפוז יום) מרכיב את הנתונים הנדרשים ומסמן מידע חסר, ואז ה-AI של Cohere Health משווה את התיעוד למדיניות הכיסוי של Humana ובקשות העומדות בקריטריונים יכולות להיות מאושרות אוטומטית. הפיילוט פעיל רק ב-Ochsner ומכסה בין היתר ניתוחי שלד-שריר, זריקות כאב וצנתור לבבי אבחוני; לא פורסמו תוצאות, והרחבה צפויה ברבעון הראשון של 2027 בהתאם לזמני ההגשה ולהיקף הבקשות.",
+    "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+    "topics": [
+      "ops",
+      "adoption"
+    ]
+  },
+  {
+    "id": "who-gi-ai4h-third-meeting-hangzhou-update",
+    "date": "2026-12-07",
+    "added": "2026-12-09",
+    "src": "WHO",
+    "fam": "regulator",
+    "title": "WHO: המפגש השלישי של היוזמה הגלובלית ל-AI בבריאות הציב סדר עדיפויות ל-2026–2027",
+    "titleSrc": "Advancing AI for health: from innovation to impact through global collaboration",
+    "summary": "במפגש השלישי של GI-AI4H (WHO, ITU ו-WIPO), שנערך בהאנגז'ו בספטמבר 2026, השתתפו יותר מ-700 משתתפים מ-41 מדינות; קול קורא גלובלי קיבל 121 הגשות עם יישומים ביותר מ-80 מדינות, ושש יוזמות הוצגו. סדר העדיפויות ל-2026–2027 כולל הערכה ורגולציה, תקני אינטראופרביליות, הנחיות חדשנות ו-IP ואתגר בנצ'מרקינג על נתוני מטופלים אמיתיים בלי להעביר אותם החוצה. הפרסום הוא עדכון ממפגש שהתקיים לפני כשלושה חודשים, והנתון על 900 מחוזות בסין מדווח על ידי הרשויות שם.",
+    "url": "https://www.who.int/palau/news/detail-global/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration",
+    "topics": [
+      "national-strategies",
+      "policy"
+    ]
   }
 ]
