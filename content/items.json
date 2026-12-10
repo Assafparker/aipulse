@@ -7884,5 +7884,125 @@
       "national-strategies",
       "policy"
     ]
+  },
+  {
+    "id": "jama-netw-open-llm-neonatal-tpn",
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "src": "JAMA Network Open",
+    "fam": "journal",
+    "title": "JAMA Network Open: מודלי שפה מתקשים בהמלצות הזנה פרנטרלית לפגים, ומודל מפוקח ייעודי מדויק מהם",
+    "titleSrc": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing",
+    "summary": "מחקר חתך ב-Stanford Health Care בחן ארבעה מודלי שפה ללא כוונון (ביניהם GPT-5.4 ו-Claude Opus 4.7) על 79,790 הוראות הזנה פרנטרלית ל-5,913 פגים. דיוק במבחני רב-ברירה הגיע ל-78.6%–82.7%, ואילו במרשם עצמו המודל המפוקח הייעודי התאים להוראות המומחים טוב יותר (r=0.88 מול 0.69 למודל הלשוני הטוב ביותר). GPT-5.4 לא עמד בכל 9 קריטריוני הבטיחות הפרמקולוגיים, ושינה מרשמים נכונים בעקבות הצעות מטעות. המחקר רטרוספקטיבי, במוסד אחד ובמשימה אחת, והערכת התשובות הפתוחות נעשתה בעיקר על ידי מודלים שופטים.",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857732",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "jama-netw-open-colorectal-early-onset-gpt4o-extraction",
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "src": "JAMA Network Open",
+    "fam": "journal",
+    "title": "JAMA Network Open: GPT-4o חילץ מהרשומות 41 אלף חולי סרטן המעי הגס ומצא ירידה בפער הגילוי בסקר בני 45–49",
+    "titleSrc": "Symptoms and Presentation of Early- and Late-Onset Colorectal Cancer Using AI-Based Data Extraction",
+    "summary": "מחקר עוקבה ב-MD Anderson כלל 41,152 חולים; GPT-4o חילץ מהרשומות את אופן ההצגה והתסמינים, בציון F1 משוקלל של 0.93–0.96 מול בדיקה ידנית של 500 רשומות, ובכ-30 שעות במקום כ-638 שעות. בקרב חולים מוקדמי הופעה (מתחת לגיל 50) גילוי בסקר היה נדיר יותר (3.2% מול 12.2%), ובגילאי 45–49 הוא עלה מ-3.5% ל-16.4% לאחר עדכון ההנחיות ב-2021. המחקר במרכז אחד, התיעוד חסר בחלק מהמקרים, ומקרי ממצא אקראי נבדקו ידנית כי המודל התקשה בהם.",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857723",
+    "topics": [
+      "research",
+      "adoption"
+    ]
+  },
+  {
+    "id": "medcity-emory-liver-radiomics-heart-failure-cac-ct",
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "Emory: AI שמנתח את הכבד בסריקות סידן כליליות שגרתיות מזהה סיכון לאי ספיקת לב",
+    "titleSrc": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
+    "summary": "צוות מ-Emory עם University Hospitals ו-Houston Methodist פיתח ציון Liver Radiomics מ-954 מאפייני תמונה של חלק הכבד הנראה בסריקות CT לסידן כלילי. הציון נבחן על 59,237 מבוגרים, כולל קבוצה חיצונית של 13,209, ובנבדקים ללא סידן כלילי גלוי ציון גבוה נקשר לסיכון גבוה פי 2.44 לאי ספיקת לב. החוקרים עדיין לא יודעים מה משקפים המאפיינים ברקמה, ולא הוכח שזיהוי מוקדם מפחית אשפוזים; נדרשים מחקרים פרוספקטיביים. הדיווח נשען על כתב עת, European Heart Journal, שפרסם לדברי הכתבה בחודש הקודם.",
+    "url": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
+    "topics": [
+      "imaging",
+      "research"
+    ]
+  },
+  {
+    "id": "medcity-zocdoc-openai-chatgpt-appointment-booking",
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "Zocdoc ו-OpenAI: קביעת תור בזמן אמת ישירות מתוך ChatGPT",
+    "titleSrc": "Zocdoc Teams Up with OpenAI to Support Real-Time Appointment Booking",
+    "summary": "משתמשים אמריקאים ב-ChatGPT יוכלו לראות זמינות תורים בזמן אמת של רופאים ברשת Zocdoc (למעלה מ-200 אלף נותני שירות ו-10 אלף תוכניות ביטוח לפי החברה) ולקבוע ביקור. Zocdoc כבר משולבת עם Gemini, Meta ועוד, והמנכ״ל צופה ש-AI ידחוף ב-2027 לטיפול מונע יזום. הנתונים והתחזית מגיעים מהחברה עצמה, ללא בדיקה בלתי תלויה, ולא פורט איך מטופל מידע המטופלים.",
+    "url": "https://medcitynews.com/2026/12/zocdoc-teams-up-with-openai-to-support-real-time-appointment-booking/",
+    "topics": [
+      "adoption",
+      "ops"
+    ]
+  },
+  {
+    "id": "stat-oura-arpa-h-advocate-heart-failure",
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "Oura מצטרפת לתוכנית ADVOCATE של ARPA-H לבינה מלאכותית באי ספיקת לב",
+    "titleSrc": "Oura joins ARPA-H's heart failure AI moonshot",
+    "summary": "לפי STAT, Oura תקבל 2 מיליון דולר לפיתוח כלי בעל אישור FDA לזיהוי החמרה באי ספיקת לב, במסגרת ADVOCATE של ARPA-H, שהתחייבה ליותר מ-60 מיליון דולר השנה. מטרת התוכנית היא כלי AI מאושר FDA שיעריך חומרת תסמינים, ימליץ על תרופות ויזמין בדיקות. מנהל התוכנית מציין שמכשירים לבישים מספקים הקשר פיזיולוגי למערכות כאלה. הכתבה חסומה בחלקה בתשלום, והסיכום מבוסס על החלק הגלוי.",
+    "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/",
+    "topics": [
+      "funding",
+      "adoption"
+    ]
+  },
+  {
+    "id": "stat-white-house-fda-states-health-ai-oversight-puzzle",
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "פאנל ביוטה: הבית הלבן, FDA והמדינות לא פתרו את \"הפאזל\" של פיקוח על AI בבריאות",
+    "titleSrc": "White House, FDA, and state officials wrestle with 'puzzle' of health AI oversight",
+    "summary": "בפאנל באירוע AI שכינס משרד מושל יוטה השתתפו נציגי הבית הלבן, FDA ומשרד ה-AI של יוטה, ונמסר כי הבלבול הרגולטורי סביב AI בבריאות לא יתבהר בקרוב. הסמכות על מוצרי \"רופא AI\" מתחלקת: המדינות מפקחות על עיסוק ברפואה ו-FDA על AI שנועד לאבחן או לטפל. הכתבה בתשלום, והסיכום מבוסס על הפתיחה בלבד.",
+    "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+    "topics": [
+      "policy",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-nanomaternalpfn-tabular-foundation-models",
+    "date": "2026-12-08",
+    "added": "2026-12-10",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "nanoMaternalPFN: משפחת מודלי יסוד טבלאיים קלים לחיזוי בריאות האם והלידה",
+    "titleSrc": "nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction",
+    "summary": "פרה-פרינט מציג שלושה מודלי יסוד טבלאיים קטנים (357 אלף עד 2.75 מיליון פרמטרים) שאומנו על משימות סינתטיות. בשמונה משימות רטרוספקטיביות עם 16–64 רשומות מתויגות, ה-AUROC לא הצביע על הבדל מובהק מול TabPFN v2 (+0.41 נקודות, רווח סמך −3.42 עד +4.23), אך חיזוי על מעבד היה מהיר פי כ-11 (6.01 מול 66.38 מילי-שניות). ל-TabPFN v2 דיוק וכיול טובים יותר, והמחברים עצמם מדגישים שהתוצאות אינן תומכות בהערכת סיכון קלינית. טרם עבר ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.13471",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "health-data-hub-prospective-study-projects-2029",
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "src": "Health Data Hub (צרפת)",
+    "fam": "regulator",
+    "title": "צרפת: מספר פרויקטי המחקר על נתוני בריאות עשוי להכפיל את עצמו עד 2029",
+    "titleSrc": "Recherche et innovation : le nombre de projets mobilisant des données de santé pourrait doubler d'ici 2029",
+    "summary": "מחקר צופה-פני-עתיד של Health Data Hub, המבוסס על 31 ראיונות וניתוח מאגר הפרויקטים הציבורי, מעריך שמ-2,856 פרויקטים ב-2025 יגיעו 5,000–8,000 בשנה החל מ-2029. מספר מאגרי הבריאות הניתנים לשימוש יעלה מכ-1,500 ב-2026 לכמעט 2,000 ב-2029, כאשר תקנת EHDS נתפסת כמאיצה ו-AI כמכפיל יכולת מחקר. אלו תחזיות ולא תוצאות, והמחקר נועד לתכנון תשתיות ולא קובע מדיניות.",
+    "url": "https://www.health-data-hub.fr/actualites/recherche-et-innovation-le-nombre-de-projets-mobilisant-des-donnees-de-sante-pourrait",
+    "topics": [
+      "national-strategies",
+      "interop"
+    ]
   }
 ]
