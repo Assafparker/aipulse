@@ -8004,5 +8004,80 @@
       "national-strategies",
       "interop"
     ]
+  },
+  {
+    "id": "jama-netw-open-chatbot-suicide-risk-consensus",
+    "date": "2026-12-10",
+    "added": "2026-12-11",
+    "src": "JAMA Network Open",
+    "fam": "journal",
+    "title": "הצהרת קונצנזוס של מומחים: כיצד צ'אטבוטים צריכים להגיב כשמשתמש חושף סיכון אובדני",
+    "titleSrc": "Artificial Intelligence Chatbot Responses to Suicide Risk Disclosure: A Consensus Statement",
+    "summary": "מחקר דלפי מותאם (פברואר–מאי 2026) עם 30 משתתפים, בהם 27 מומחים ושלושה בעלי ניסיון אישי, הגיע להסכמה על תגובות רצויות בחמש רמות סיכון: חיזוק ואסטרטגיות התמודדות בסיכון נמוך, תכנון בטיחות בסיכון בינוני, ועידוד קשר עם אנשים קרובים ועם אנשי מקצוע בכל הרמות. המומחים סימנו כמזיקים מתן מידע על אמצעים וסיוע בכתיבת מכתב פרידה. המחברים מדגישים שזו הצהרת קונצנזוס ולא הנחיה מבוססת ראיות, הפאנל קטן ובעיקר אמריקאי, והתרחישים היו היפותטיים.",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857786",
+    "topics": [
+      "mental",
+      "ethics"
+    ]
+  },
+  {
+    "id": "lingsante-3-1-flash-medical-moe-arxiv",
+    "date": "2026-12-10",
+    "added": "2026-12-11",
+    "src": "arXiv (cs.CL)",
+    "fam": "preprint",
+    "title": "LingSante-3.1-flash: מודל פתוח בארכיטקטורת MoE שנבנה לחשיבה רפואית",
+    "titleSrc": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "summary": "הפרה-פרינט מציג מודל פתוח-משקלים עם 560 מיליארד פרמטרים בסך הכול ו-25 מיליארד פעילים לטוקן, שאומן בשלושה שלבים וכולל קורפוס רפואי מנוטר של 2.4 טריליון טוקנים. התקציר טוען לביצועים חזקים במשימות חשיבה וסוכנים רפואיות וכלליות, אך אינו מציג ציונים או השוואות, ואין בו עדות לאימות קליני או לבדיקות בטיחות. עבודה מגרסה אחת שטרם עברה ביקורת עמיתים והשיוך המוסדי אינו מצוין בעמוד.",
+    "url": "https://arxiv.org/abs/2612.16318",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "arxiv-age-reliance-ed-triage-counterfactuals",
+    "date": "2026-12-10",
+    "added": "2026-12-11",
+    "src": "arXiv (cs.AI)",
+    "fam": "preprint",
+    "title": "ביקורת הטיית גיל במודלי מיון במיון: מודל מכוונן נוטה להמעיט בדחיפות של צעירים עם אובדנות ופסיכוזה",
+    "titleSrc": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+    "summary": "המאמר, שהתקבל ל-AAAI AISI 2027, בוחן על נתוני MIMIC-IV של מבוגרים בני 18–40 האם מודל הערכת דחיפות במיון נשען מכנית על הגיל, באמצעות עמיתים בני +40 שנה שנוצרו במודל VAE. במודל שכוונן נמצאה תת-הערכת דחיפות בגרסה המבוגרת בשניים מארבעה מצבים, מחשבות אובדניות ופסיכוזה, ובאוטם שריר הלב ושבץ אבדו הקצאות בדחיפות הגבוהה ביותר. הנגדיות נוצרו במודל ולא נצפו בפועל, והגיל מתואם עם סימנים חיוניים, ולכן ייחוס הסיבתיות מוגבל.",
+    "url": "https://arxiv.org/abs/2612.16769",
+    "topics": [
+      "ethics",
+      "research"
+    ]
+  },
+  {
+    "id": "medcity-medscape-gray-areas-feature",
+    "date": "2026-12-10",
+    "added": "2026-12-11",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "Medscape מוסיפה לחיפוש הקליני מבוסס ה-AI שלה סימון של תחומי ראיות לא חד-משמעיות",
+    "titleSrc": "New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence",
+    "summary": "תכונת Gray Areas מוסיפה לתשובות ה-AI של פלטפורמת החיפוש הקליני של Medscape מודול שמסמן שהראיות אינן פשוטות, ומציעה שאלות המשך. לפי המדווח הפלטפורמה זמינה חינם לרופאים מאומתים באמצעות מספר מזהה, ו-Medscape מציינת יותר ממיליון ביקורים בחודש ו-14 מיליון משתמשים. הכתבה מבוססת על דברי סגן נשיא המוצר של החברה, ללא הערכה בלתי תלויה של דיוק התכונה.",
+    "url": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
+    "topics": [
+      "adoption",
+      "research"
+    ]
+  },
+  {
+    "id": "medcity-younger-adults-ai-health-advice-survey",
+    "date": "2026-12-07",
+    "added": "2026-12-11",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "סקר: כמעט 3 מכל 10 בני דור Z רואים בצ'אטבוטי AI מקור מידע בריאותי מהימן",
+    "titleSrc": "New Research Shows that Younger Adults Lean on AI for Health Advice",
+    "summary": "סקר של Harris Poll שנערך באוקטובר 2026 בקרב 2,003 מבוגרים אמריקאים מצא שכמעט 3 מכל 10 בני 18–29 רואים בצ'אטבוטי AI מקור מהימן למידע בריאותי, לעומת 6% מבני דור הבייבי בום. 74% מהנסקרים התקשו להחליט היכן לפנות לטיפול ו-26% מדור Z הגיעו למיון משום שלא ידעו לאן אחר. הסקר הוזמן על ידי Conduit Health Partners, חברה שמוכרת שירות קו ייעוץ סיעודי, ולכן יש לה אינטרס בממצאים.",
+    "url": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/",
+    "topics": [
+      "adoption",
+      "ethics"
+    ]
   }
 ]
