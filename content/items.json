@@ -8079,5 +8079,79 @@
       "adoption",
       "ethics"
     ]
+  },
+  {
+    "id": "google-research-dr-one-million-screenings",
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "src": "Google Research",
+    "fam": "lab",
+    "title": "עשור אחרי המאמר המכונן: מעל מיליון סינוני עיניים בסיוע AI לזיהוי רטינופתיה סוכרתית",
+    "titleSrc": "10 years: From a landmark paper to one million AI eye screenings",
+    "summary": "גוגל מדווחת שמעל מיליון סינונים בסיוע המודל בוצעו במאות מרפאות בהודו, תאילנד ואוסטרליה, ובתאילנד הוא משולב בתוכנית הסינון הלאומית ביותר מ-140 בתי חולים. ברשת Aravind בהודו מתבצעים כ-1,000 סינונים ביום, ויש מחקר יישום תאילנדי של כ-30,000 מטופלים. הפוסט נכתב על ידי גוגל עצמה; באוסטרליה השימוש הוא במסלול Authorised Prescriber ולא באישור מוצר מלא.",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "topics": [
+      "imaging",
+      "adoption"
+    ]
+  },
+  {
+    "id": "mhra-pccp-draft-guidance-ai-devices",
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "src": "MHRA",
+    "fam": "regulator",
+    "title": "MHRA מפרסמת לייעוץ ציבורי טיוטת הנחיה לתוכניות בקרת שינוי מוגדרות מראש למכשירי AI רפואיים",
+    "titleSrc": "MHRA seeks views on software and AI medical devices improvements",
+    "summary": "הטיוטה מאפשרת ליצרנים להגדיר מראש מעטפת של שינויים מותרים בתוכנה רפואית מבוססת AI ולהסכים עליה בעת ההסמכה, כך שלא יידרש תהליך רגולטורי חדש לכל עדכון. זו ההמלצה הראשונה שמיושמת מתוך 44 המלצות הוועדה הלאומית לרגולציית AI בבריאות, שהממשלה קיבלה את כולן. ההתייעצות פתוחה עד 12 בפברואר 2027, והטיוטה עדיין אינה מחייבת.",
+    "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+    "topics": [
+      "policy"
+    ]
+  },
+  {
+    "id": "medrxiv-llm-pathology-report-error-detection",
+    "date": "2026-12-07",
+    "added": "2026-12-12",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "מודלי שפה מכווננים מזהים טעויות בדוחות פתולוגיה טוב יותר מבסיס BiomedBERT",
+    "titleSrc": "Generative Large Language Models for Automated Pathology Report Error Detection",
+    "summary": "במדגם של 1,322 זוגות דוחות עם ובלי שגיאות הגיע Mistral-3.1-24B ל-0.920 macro F1 ו-Qwen-3.8-27B ל-0.911, לעומת 0.788 לבסיס BiomedBERT. הכי משמעותי היה היתרון בשגיאות היפוך שלילה וכיוון שינוי. רוב הדוחות סינתטיים ורק 198 מהם נבדקו בידי פתולוגים, ומדובר ב-preprint ללא ביקורת עמיתים.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1",
+    "topics": [
+      "research",
+      "imaging"
+    ]
+  },
+  {
+    "id": "medcity-hipaa-final-rule-patient-access",
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "כלל HIPAA סופי מקצר את זמן המענה לבקשות רשומה רפואית ל-15 יום ומחזק גישה דרך אפליקציות בריאות",
+    "titleSrc": "New HIPAA Rule Makes Data Easily Shareable, But Will it Keep it Safe?",
+    "summary": "לפי הכתבה, HHS פרסם כלל סופי ב-19 בנובמבר 2026 שמקצר את מועד המענה לבקשות רשומה מ-30 ל-15 יום ומאפשר למטופלים לגשת למידע דרך אפליקציות בריאות ולהורות על העברתו לצדדים שלישיים. הכלל נכנס לתוקף ב-19 בינואר והציות נדרש עד 19 ביולי. הכתבה מזהירה שהגנות HIPAA בדרך כלל אינן חלות על האפליקציות עצמן, ומעלה חשש מסוכני AI; המאמר כולל תוכן ממומן.",
+    "url": "https://medcitynews.com/2026/12/new-hipaa-rule-makes-data-easily-shareable-but-will-it-keep-it-safe/",
+    "topics": [
+      "policy",
+      "interop"
+    ]
+  },
+  {
+    "id": "medcity-stellarus-marketplace-health-plans",
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "Stellarus, שפרשה מ-Blue Shield of California, משיקה מרקטפלייס שמחבר קופות חולים אמריקאיות לפתרונות טיפול",
+    "titleSrc": "Stellarus Launches Marketplace to Connect Health Plans to Care Solutions",
+    "summary": "המרקטפלייס פועל על פלטפורמת Bridge ומושק עם ארבעה שותפים: Delfina Care לחיזוי סיכוני הריון, LainaHealth לפיזיותרפיה וירטואלית, Signos ו-Camber. שלוש קופות מצוינות כעובדות עם החברה. הכתבה מבוססת על דברי מנכ״לית החברה, ללא נתוני תוצאות, מחירים או הערכה בלתי תלויה.",
+    "url": "https://medcitynews.com/2026/12/stellarus-launches-marketplace-to-connect-health-plans-to-care-solutions/",
+    "topics": [
+      "marketplace",
+      "funding"
+    ]
   }
 ]
