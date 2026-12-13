@@ -8153,5 +8153,63 @@
       "marketplace",
       "funding"
     ]
+  },
+  {
+    "id": "deepmind-alphafold-kinome",
+    "date": "2026-12-10",
+    "added": "2026-12-13",
+    "src": "Google DeepMind",
+    "fam": "lab",
+    "title": "AlphaFold Kinome: מיפוי רשתות האיתות של התא וחיזוי איזה קינאז מזרחן כל אתר",
+    "titleSrc": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "summary": "המודל, שנבנה על AlphaFold 3, מחזה איזה קינאז מוסיף קבוצת פוספט לחלבון מטרה, ושחרר מעל 150 מיליון תחזיות בשש מינים. מול 372 קינאזים אנושיים קינאז ידוע מדורג בממוצע בין 12 המובילים, לעומת 33 בשיטות סינון פפטידים. אלו תחזיות ממוצעות שדורשות אימות במעבדה, ואימות הניסוי התמקד בעיקר בקינאז אחד בשמרים; התחזיות חינמיות למחקר לא מסחרי בלבד.",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "topics": [
+      "research"
+    ]
+  },
+  {
+    "id": "mohw-korea-social-security-ai-symposium-2026",
+    "date": "2026-12-10",
+    "added": "2026-12-13",
+    "src": "משרד הבריאות והרווחה של קוריאה (MOHW)",
+    "fam": "regulator",
+    "title": "קוריאה: סימפוזיון AI לביטחון סוציאלי ותצוגת שבעה פרויקטי AX, חמישה מהם בתמיכה נפשית",
+    "titleSrc": "MOHW and SSIS Hold 2026 Social Security AI Symposium and Welfare AX Showcase",
+    "summary": "משרד הבריאות והרווחה ושירות המידע לביטחון סוציאלי (SSIS) קיימו ב-9–10 בדצמבר אירוע בסיאול על שילוב AI במנהל הרווחה ובטיפול ביתי. שבעה פרויקטים מתוכנית AX Sprint הציגו התקדמות: חמישה בתמיכה נפשית ושניים בהכוונה לשירותי רווחה אזוריים. הפרסום הוא דיווח על אירוע, ללא יעדים כמותיים, תקציב או תוצאות מדידות.",
+    "url": "https://www.mohw.go.kr/board.es?mid=a20401000000&bid=0032&list_no=1492868&act=view",
+    "topics": [
+      "national-strategies",
+      "mental"
+    ]
+  },
+  {
+    "id": "medrxiv-ai-cds-packaging-lifecycle",
+    "date": "2026-12-07",
+    "added": "2026-12-13",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "מארזי תוכנה לניהול מחזור החיים של כלי תמיכה בהחלטה קלינית מבוססי AI",
+    "titleSrc": "From the computer lab to the clinic: a packaging approach for lifecycle management of AI clinical decision support tools",
+    "summary": "המחברים בנו אב-טיפוס שמארז כלי AI קליני יחד עם המידע והראיות לאורך מחזור חייו, על בסיס תקנים קיימים, ובדקו שהמארז משוחזר בסביבות חישוב שונות. הבדיקה נעשתה על נתונים סינתטיים בלבד ומראה היתכנות טכנית, לא ביצועים או בטיחות קליניים. פרה-פרינט שטרם עבר ביקורת עמיתים, ללא מדדים מספריים.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369834v1",
+    "topics": [
+      "ops",
+      "adoption"
+    ]
+  },
+  {
+    "id": "stat-fda-technology-chief-seehafer",
+    "date": "2026-12-09",
+    "added": "2026-12-13",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "סגן הנציב לטכנולוגיה ב-FDA: AI ככלי תומך למומחים, לצד הגברת הפיקוח על מכשירי AI",
+    "titleSrc": "FDA's new technology chief on AI as a tool for supporting experts",
+    "summary": "ראיון STAT עם ג'ארד סיהופר, סגן הנציב הראשון לטכנולוגיה ב-FDA (מונה בספטמבר), שהסוכנות מגבירה פיקוח על מכשירים מבוססי AI ובונה כלי AI פנימיים. הקטע הגלוי מציין את המינוי לצד נציבה זמנית חדשה וסגן נציב לתרופות. עיקר הראיון מאחורי חומת תשלום ולכן הפרטים חלקיים.",
+    "url": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/",
+    "topics": [
+      "policy"
+    ]
   }
 ]
