@@ -8211,5 +8211,65 @@
     "topics": [
       "policy"
     ]
+  },
+  {
+    "id": "medrxiv-onedge-net-pneumonia-quantization-audit",
+    "date": "2026-12-08",
+    "added": "2026-12-14",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "בדיקת בטיחות טרום-פריסה למודל זעיר לסינון דלקת ריאות בצילומי חזה במכשירי קצה",
+    "titleSrc": "OnEdge-Net: A Pre-Deployment Quantization-Triage Safety Audit and Feasibility Study for Edge Pneumonia Screening in Low-Resource Clinical Settings",
+    "summary": "רשת קונבולוציה זעירה (54 אלף פרמטרים, כ-93KB לאחר קוונטיזציה) הגיעה ל-AUC של 0.957 ורגישות 0.950 בסט בדיקה של 476 מקרים, אך הקוונטיזציה הורידה בדרגת דחיפות 23 מתוך 31 מקרי גבול, ובוולידציה חיצונית על צילומי חזה מניגריה הספציפיות צנחה ל-0.203 עקב למידת קיצורי דרך (סימנים בשולי התמונה). פרה-פרינט שטרם עבר ביקורת עמיתים; המחברים מציגים אותו כמסגרת ביקורת ולא ככלי מוכן לשימוש קליני.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369821v1",
+    "topics": [
+      "imaging",
+      "ethics"
+    ]
+  },
+  {
+    "id": "medrxiv-grpo-vs-sft-medical-vqa-image-swaps",
+    "date": "2026-12-07",
+    "added": "2026-12-14",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "האם שיפור בדיוק במודלי ראייה-שפה רפואיים משקף שימוש בתמונה? מבחן החלפת תמונות",
+    "titleSrc": "Answer-Only SFT and GRPO on Paired Image Swaps in Medical VQA",
+    "summary": "המחברים השוו כוונון מפוקח (SFT) ללמידת חיזוק GRPO במודל Qwen2.5-VL-3B על שאלות רפואיות מבוססות תמונה, בבדיקה של 1,536 זוגות עם תמונה מוחלפת. GRPO היה נמוך ב-2.7 נקודות אחוז בדיוק הרגיל אך גבוה ב-1.7 נקודות בבדיקת ההחלפה, והתרומה נבעה כמעט כולה ממאגר אחד (ISIC 2020). עוד נמצא ש-634 מתוך 1,615 שאלות בפיצול הבדיקה של Med-R1 משתמשות בתמונות זהות לאימון; פרה-פרינט, מודל קטן ובנצ'מרק ציבורי בלבד.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369694v1",
+    "topics": [
+      "research",
+      "foundation-models"
+    ]
+  },
+  {
+    "id": "arxiv-patient-journeys-medical-evidence-graphs",
+    "date": "2026-12-10",
+    "added": "2026-12-14",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "גרפי ראיות רפואיים ממסעות מטופלים: זיכרון מובנה משפר מענה על שאלות קליניות",
+    "titleSrc": "From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory",
+    "summary": "מערכת מענה על שאלות קליניות עם זיכרון מובנה בצורת גרף העלתה את ה-F1 ברמת המטופל מ-0.489 ל-0.585 בשאלות אוכלוסייה מתוך Patient Journey Insight Benchmark, תוך קיצור חציוני של זמן המענה ב-61% והפחתת צריכת הטוקנים ב-63%. התוצאות נבדקו גם על מערך סינתטי של 321 מטופלים וב-LongHealth. פרה-פרינט שטרם עבר ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.17673",
+    "topics": [
+      "research",
+      "ops"
+    ]
+  },
+  {
+    "id": "arxiv-ochre-radiology-report-evaluation",
+    "date": "2026-12-11",
+    "added": "2026-12-14",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "OCHRE: מדד להערכת דוחות רדיולוגיה שנותן משקל גבוה יותר לממצאים חריגים",
+    "titleSrc": "Calibrating the weight of normal and abnormal findings in radiology report evaluation",
+    "summary": "המחברים בנו על מדד GREEN את OCHRE, המשקלל ממצאים חריגים יותר מתקינים לפי כיול של רדיולוגים, כיוונו 18 מודלים פתוחים (270 מיליון עד 8 מיליארד פרמטרים) ופרסמו את RadEval-MF עם 324 ממצאים מתויגים. הדיוק עלה ל-0.70 לעומת 0.62 של GREEN, והמתאם לשיפוט רדיולוגים ל-0.65 לעומת 0.59 באחד המבחנים. פרה-פרינט שטרם עבר ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.18376",
+    "topics": [
+      "imaging",
+      "research"
+    ]
   }
 ]
