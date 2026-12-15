@@ -8271,5 +8271,139 @@
       "imaging",
       "research"
     ]
+  },
+  {
+    "id": "kr-public-healthcare-ai-network",
+    "date": "2026-11-16",
+    "added": "2026-12-15",
+    "src": "משרד הבריאות והרווחה של קוריאה (MOHW)",
+    "fam": "regulator",
+    "title": "קוריאה משיקה רשת AI לבתי חולים ציבוריים: 35 בתי חולים ב-2027 וכל 72 ב-2029",
+    "titleSrc": "Korea Launches Public Healthcare AI Network to Connect Regional Hospitals",
+    "summary": "משרד הבריאות הקוריאני השיק פיילוט של רשת AI ציבורית שמחברת את בית החולים האוניברסיטאי קנגוון בצ'ונצ'ון ואת המרכז הרפואי יונגוול. שלושה סוכני AI מלווים את מסע המטופל — העברה בין בתי חולים, ניתוח, שחרור והחזרה לבית חולים אזורי — וזמן כתיבת מכתב הפניה אמור לרדת מ-10 דקות לדקה. התוכנית היא לחבר 35 בתי חולים ציבוריים ב-2027 ואת כל 72 בתי החולים הציבוריים בארץ עד 2029; אין בדף נתון תקציבי, וההשפעה הקלינית טרם נמדדה.",
+    "url": "https://www.mohw.go.kr/gallery.es?mid=a20402000000&bid=0006&b_list=12&act=view&list_no=380635",
+    "topics": [
+      "national-strategies",
+      "adoption"
+    ]
+  },
+  {
+    "id": "mhra-device-regulations-parliament",
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "src": "MHRA",
+    "fam": "regulator",
+    "title": "בריטניה הניחה בפרלמנט תקנות מכשור רפואי חדשות: זיהוי מכשירים ייחודי ונתיבי הסתמכות על FDA ועל רגולטורים נוספים",
+    "titleSrc": "New medical device regulations to strengthen patient safety laid before Parliament",
+    "summary": "ה-MHRA הניחה ב-14 בדצמבר בפני הפרלמנט טיוטת תקנות מכשור רפואי: דרישות בטיחות וביצועים מחמירות, איסור על טענות מטעות לגבי מכשירים ובדיקות אבחון, מזהה ייחודי (UDI) וכרטיסי שתל. התקנות כוללות נתיבי הסתמכות על אישורים מאוסטרליה, קנדה וארה״ב, ויכנסו לתוקף שישה חודשים אחרי אישור הפרלמנט, עם תקופות מעבר. אין בהודעה הוראות ספציפיות לתוכנה או ל-AI — ההתייחסות לכך מגיעה בהתייעצות נפרדת שפורסמה ב-11 בדצמבר.",
+    "url": "https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
+    "topics": [
+      "policy"
+    ]
+  },
+  {
+    "id": "landig-pcavision",
+    "date": "2026-12-09",
+    "added": "2026-12-15",
+    "src": "The Lancet Digital Health",
+    "fam": "journal",
+    "title": "אולטרסאונד רב-פרמטרי בסיוע AI מול MRI לגילוי סרטן ערמונית: אי-נחיתות לא הוכחה, אך נשמרה במחלה בדרגה גבוהה",
+    "titleSrc": "Artificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands",
+    "summary": "מחקר פרוספקטיבי רב-מרכזי בהולנד השווה אולטרסאונד רב-פרמטרי בסיוע AI ל-MRI באבחון סרטן ערמונית, בתכנון מזווג של אי-נחיתות. אי-נחיתות לא הוכחה לסרטן בדרגת ISUP 2 ומעלה, אך בניתוחים של מחלה בדרגה גבוהה יותר (ISUP 3 ומעלה, או ISUP 2 ומעלה עם גידול קריביפורמי או קרצינומה תוך-צינורית) התוצאה נשארה בתוך גבול אי-הנחיתות. המחברים מציינים שיעור החרגה של בדיקות האולטרסאונד כמגבלה חשובה, אך ניתנת לטיפול.",
+    "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00099-3/fulltext",
+    "topics": [
+      "imaging",
+      "research"
+    ]
+  },
+  {
+    "id": "landig-cescail",
+    "date": "2026-12-10",
+    "added": "2026-12-15",
+    "src": "The Lancet Digital Health",
+    "fam": "journal",
+    "title": "קריאה בסיוע AI של קפסולת קולון עם קדם-קריאה של אחות שמרה על דיוק אבחוני וקיצרה משמעותית את זמן הרופא",
+    "titleSrc": "Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study",
+    "summary": "מחקר מזווג רב-מרכזי (CESCAIL) בדק קריאה בסיוע זיהוי ממוחשב של פוליפים בבדיקת קפסולת קולון, בשילוב קדם-קריאה של אחות, מול קריאה רגילה של רופא. לפי המסקנה המחברים, הדיוק האבחוני נשמר ובמקביל זמן הקריאה של הרופא ירד באופן ניכר. הנתונים המספריים המלאים אינם מופיעים בתקציר שנסרק, ולכן כדאי לעיין בגוף המאמר לפני הסקת מסקנות על הכללה למערכות אחרות.",
+    "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00114-7/fulltext",
+    "topics": [
+      "imaging",
+      "adoption"
+    ]
+  },
+  {
+    "id": "landig-editorial-consumer-genai",
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "src": "The Lancet Digital Health",
+    "fam": "journal",
+    "title": "מערכת Lancet Digital Health: ל-AI צרכני יש השלכות בריאות ציבור בסיכון גבוה, בעידן ChatGPT Health וסוכנים אישיים",
+    "titleSrc": "The high-stakes public health implications of consumer generative AI",
+    "summary": "מאמר המערכת של סוף השנה מציין שקצב הפיתוח של AI גנרטיבי צרכני עבר את הצפי: ב-2026 הושקו סוכנים אישיים, מוקדי בריאות ייעודיים כמו ChatGPT Health ומסחר סוכני, לצד שיפורים ביכולות כמו שימוש במחשב. המערכת מדגישה את ההשלכות על בריאות הציבור של שימוש רחב כזה. זהו מאמר דעה ולא מחקר, ללא נתוני ביצועים חדשים.",
+    "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00168-8/fulltext",
+    "topics": [
+      "ethics",
+      "adoption"
+    ]
+  },
+  {
+    "id": "npj-dm-west-africa-ai-governance",
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "src": "npj Digital Medicine",
+    "fam": "journal",
+    "title": "ממשל AI למערכות בריאות במערב אפריקה: רגולציה שמותאמת ליכולת המקומית ולא מיובאת כמות שהיא",
+    "titleSrc": "AI governance for West African health systems in transition",
+    "summary": "מאמר עמדה טוען שמערכות הבריאות במערב אפריקה זקוקות לפיקוח על AI שמתחשב ביכולות קליניות, דיגיטליות ורגולטוריות לא אחידות. המחברים מציעים ממשל \"מותאם מעבר\" שמסדר את פריסת ההתערבויות ובונה יכולת פיקוח בלי לוותר על בטיחות ושוויון, עם שלוש עדיפויות שממחישה רפואת הלב: תיקוף רלוונטי להקשר, ניטור אחראי לאחר הפריסה ותיאום אזורי של נתונים ורכש. זו עמדה מושגית ללא נתוני יישום.",
+    "url": "https://www.nature.com/articles/s41746-026-03544-y",
+    "topics": [
+      "ethics",
+      "national-strategies"
+    ]
+  },
+  {
+    "id": "nbme-multimodal-traceable-evidence",
+    "date": "2026-12-10",
+    "added": "2026-12-15",
+    "src": "Nature Biomedical Engineering",
+    "fam": "journal",
+    "title": "דעה ב-Nature BME: AI קליני רב-מודלי חייב להראות מה תומך בכל המלצה, מה חסר ומתי אי-ודאות מצדיקה בדיקה נוספת",
+    "titleSrc": "Multimodal clinical AI needs traceable evidence",
+    "summary": "המחברים טוענים שאף ש-AI קליני רב-מודלי יכול לשלב מקורות רבים של נתונים ביו-רפואיים, רופאים עדיין צריכים לדעת מה תומך בכל המלצה, איזה מידע חסר או משוער, ומתי אי-הוודאות מצדיקה בדיקה או סקירה נוספת. זהו מאמר עמדה ולא מחקר אמפירי, ללא נתוני ביצועים.",
+    "url": "https://www.nature.com/articles/s41551-026-01848-8",
+    "topics": [
+      "ethics",
+      "research"
+    ]
+  },
+  {
+    "id": "medrxiv-tabpfn-cognitive-impairment",
+    "date": "2026-12-10",
+    "added": "2026-12-15",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "מודל יסוד טבלאי, AutoML ורגרסיה לוגיסטית ביצעו כמעט זהה באיתור ליקוי קוגניטיבי מנתונים שגרתיים",
+    "titleSrc": "Simple linear models compared with automated machine learning and a tabular foundation model for detecting cognitive impairment from routine clinical data",
+    "summary": "ניתוח של 3,014 מבוגרים בני 60 ומעלה מסקר NHANES 2011–2014 השווה את מודל היסוד הטבלאי TabPFN, AutoML-Multiverse ו-12 מסווגים בסיסיים. הדיוק המאוזן היה כמעט זהה: 0.763 ל-TabPFN, 0.761 לרגרסיה לוגיסטית ו-0.759 ל-AutoML, ללא הבדל מובהק; ב-94% מהריצות AutoML בחר מסווג ליניארי. המודלים נשענו בעיקר על השכלה, גיל ויחס הכנסה-עוני, ולכן ייתכן שהתוצאה משקפת גם גורמים חברתיים — פרפרינט שטרם עבר ביקורת עמיתים.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "stat-safety-net-hospitals-ai",
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "AI עשוי להועיל הכי הרבה לבתי חולים ציבוריים — אבל יש להם פחות יכולת לנטר אותו בבטחה",
+    "titleSrc": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+    "summary": "מנהל הבריאות הראשי של Parkland Health בדאלאס מתאר ניטור שוטף של כלי AI: שינוי בפלט אלגוריתם חיזוי אחרי עדכון מודל זוהה בבדיקה ידנית, והכלי הושעה ותוקן. כלי להערכת הידרדרות שתוקף למבוגרים הופעל גם על ילד, והמרכז עצר את השימוש ותיקף אותו מחדש. הוא מזהיר מפני \"שוק AI דו-שכבתי\" משום שהניטור ב-Parkland נשען על מימון פילנתרופי ובתי חולים קטנים לא יכולים לממן אותו, וקורא לסבסוד ולהנחיות ברורות. מדובר בעדות של מוסד בודד.",
+    "url": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/",
+    "topics": [
+      "ethics",
+      "adoption"
+    ]
   }
 ]
