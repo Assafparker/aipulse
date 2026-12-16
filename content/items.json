@@ -8405,5 +8405,65 @@
       "ethics",
       "adoption"
     ]
+  },
+  {
+    "id": "onc-tefca-hospital-participation-grows",
+    "date": "2026-12-14",
+    "added": "2026-12-16",
+    "src": "ASTP/ONC (HealthIT.gov)",
+    "fam": "regulator",
+    "title": "השתתפות בתי החולים ב-TEFCA גדלה: 53% מהבתי החולים מדווחים על הצטרפות",
+    "titleSrc": "Hospital Participation in the Trusted Exchange Framework and Common Agreement Grows",
+    "summary": "לפי סקר ה-IT של איגוד בתי החולים האמריקאי לשנת 2026, 53% מבתי החולים משתתפים ב-TEFCA, עלייה של 10 נקודות האחוז לעומת 2025, ועוד 31% מתכננים להצטרף. הרשת מחברת כמעט 25,000 ארגונים ותמכה בהחלפה של יותר ממיליארדיים מסמכים מאז הפעלתה בסוף 2023. נותר פער: 41% מהבתי החולים העצמאיים ו-50% מבתי החולים הכפריים הקריטיים משתתפים, ו-11% מכלל בתי החולים אינם מכירים את המסגרת. הנתונים מבוססים על דיווח עצמי בסקר.",
+    "url": "https://healthit.gov/blog/tefca/hospital-participation-in-the-trusted-exchange-framework-and-common-agreement-grows/",
+    "topics": [
+      "interop",
+      "adoption"
+    ]
+  },
+  {
+    "id": "medcity-ama-fsmb-ai-regulation-differ",
+    "date": "2026-12-15",
+    "added": "2026-12-16",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "איך ה-AMA ומועצות הרישוי הרפואי בארה״ב נבדלים בגישתם להסדרת AI",
+    "titleSrc": "How AMA and the Federation of State Medical Boards Differ When it Comes to Regulating AI",
+    "summary": "הפדרציה של מועצות הרישוי הרפואי (FSMB) פרסמה טיוטת הנחיות להסדרת AI בפרקטיקה הרפואית, ושבוע אחר כך פרסם ה-AMA המלצות לארגזי חול רגולטוריים ברמת המדינה. ה-AMA דורש תפקיד סטטוטורי למועצות לאורך חיי הפיילוט ומעורבות מרכזית של מטופלים, ואילו FSMB רואה במועצות מאשרות בשלב הפיילוט בלבד ומציעה מרשם לאומי של כלים שאושרו. ההנחיות הסופיות של FSMB צפויות באפריל 2027 אחרי תקופת תגובות שתסתיים בפברואר. מדובר בטיוטות והמלצות שאינן מחייבות.",
+    "url": "https://medcitynews.com/2026/12/how-ama-and-the-federation-of-state-medical-boards-differ-when-it-comes-to-regulating-ai/",
+    "topics": [
+      "ethics",
+      "adoption"
+    ]
+  },
+  {
+    "id": "arxiv-2612-22219-virtual-control-arms-oncology",
+    "date": "2026-12-14",
+    "added": "2026-12-16",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "מתי מודלי מטופל יכולים לתמוך בזרועות ביקורת וירטואליות? מודל עולם ומודל שפה קליני על 72 ניסויים אונקולוגיים",
+    "titleSrc": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
+    "summary": "המחברים בוחנים מודל עולם ומודל שפה קליני בעל 4 מיליארד פרמטרים (R0), שאומן על רשומות בריאות ללא נתוני ניסויים, על 72 ניסויים אונקולוגיים ציבוריים עם 43,793 מטופלים. בזרוע ביקורת וירטואלית מלאה הטיית ההישרדות נטולת ההתקדמות החציונית היא 0.098 מול 0.327 בשיפור גרדיאנטי; בתכנון היברידי עם 10% ביקורת אמיתית רווחי הסמך צרים ב-26%. אימות מול יחסי סיכון אמיתיים התאפשר רק ב-10 מתוך 72 הניסויים, וזהו מאמר סדנה ללא ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.22219",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "digitalhealthnews-epic-mcp-third-party-agents",
+    "date": "2026-12-09",
+    "added": "2026-12-16",
+    "src": "Digital Health News",
+    "fam": "press",
+    "title": "Epic תפתח שרתי MCP לסוכני AI של צד שלישי ברבעון הראשון של 2027",
+    "titleSrc": "Epic to Launch MCP Server Capabilities for Third-Party AI Agents in 2027",
+    "summary": "Epic מתכננת להוסיף יכולות שרת MCP שיאפשרו לסוכני AI חיצוניים לגשת למידע קליני במערכת, בשלב ראשון לקריאה בלבד ובהישענות על ממשקי FHIR קיימים מבוססי USCDI, עם אימות OAuth. בדיקות עם בתי חולים שותפים מתוכננות עד סוף 2026, ומחברים (Connectors) של מפתחים יופיעו ב-Epic Showroom ממרץ 2027, בתשלום שטרם נחשף. הדיווח נשען על דברי בכירי Epic בכתבה של Fierce Healthcare ועל דוח אנליסטים, ולא על הודעה רשמית של Epic. תאריך הפרסום נלקח מעדכון הדף האחרון.",
+    "url": "https://www.digitalhealthnews.com/epic-to-launch-mcp-server-capabilities-for-third-party-ai-agents-in-2027",
+    "topics": [
+      "interop",
+      "adoption"
+    ]
   }
 ]
