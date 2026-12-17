@@ -8465,5 +8465,139 @@
       "interop",
       "adoption"
     ]
+  },
+  {
+    "id": "medcitynews-alterra-frontier-models-clinical-tasks-fail",
+    "date": "2026-12-16",
+    "added": "2026-12-17",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "דוח: מודלי AI מובילים נכשלים ברוב משימות הרפואה הקליניות",
+    "titleSrc": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+    "summary": "בבדיקת ביצועים של Alterra Labs על 100 משימות קליניות ב-20 התמחויות, שיעור ההצלחה בניסיון ראשון היה 47% ל-GPT-6.3 Astra, 36% ל-Claude Fable 5.2 ו-34% ל-Gemini 4 Carbon; החמצה של קריטריון אחד מתוך כ-24 משוקללים פוסלת את המשימה. הבדיקה רצה בסביבת EHR מדומה, והרובריקה נבנתה על ידי רופאים שהועסקו אצל Alterra, ספקית שמתארת עצמה כחברת בטיחות AI, ולכן מדובר בנתוני יצרן שלא נבדקו חיצונית.",
+    "url": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
+    "topics": [
+      "research",
+      "foundation-models"
+    ]
+  },
+  {
+    "id": "arxiv-2612-25097-right-numbers-wrong-decisions-medical-fm",
+    "date": "2026-12-11",
+    "added": "2026-12-17",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "מספרים נכונים, החלטות שגויות במודלי יסוד רפואיים",
+    "titleSrc": "Right Numbers but Wrong Decisions in Medical Foundation Models",
+    "summary": "המחבר בחן מודל MedGemma 2 E4B על 632 החלטות שנגזרו מ-195 נושאי מטא-אנליזה: המודל קרא נכון 99.5% מהמספרים אך החליט נכון ב-387 מתוך 632 (BSRA של 63.0). כתיבה מפורשת של כל תנאי לצד המספרים העלתה את הדיוק ל-99.8, ואילו בחמישה מודלים רפואיים אחרים הרווח הממוצע היה 6.3 נקודות ומודל אחד אף הורע. מדובר בפרה-פרינט שאינו הערכה קלינית ואינו עבר ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.25097",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "arxiv-2612-24164-omnicardio-cardiovascular-signal-fm",
+    "date": "2026-12-15",
+    "added": "2026-12-17",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "OmniCardio: מודל יסוד אוטורגרסיבי ליצירת אותות לב וכלי דם",
+    "titleSrc": "A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation",
+    "summary": "OmniCardio אומן מראש על 8,424 שעות של הקלטות PPG, ‏ECG ולחץ דם עורקי, ומטפל ב-33 תצורות של ניקוי רעש, השלמה ותרגום בין אותות. תרגום PPG מפרק כף היד ל-ECG הפחית ב-79% את שגיאת הערכת הדופק, והשלמת ECG העלתה את דיוק זיהוי פרפור פרוזדורים מ-62.8% ל-95.0%. התוצאות מדווחות על ידי המחברים בפרה-פרינט, ללא ביקורת עמיתים ובלי אימות קליני פרוספקטיבי.",
+    "url": "https://arxiv.org/abs/2612.24164",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "arxiv-2612-25099-cpglm-agentic-clinical-guidelines",
+    "date": "2026-12-15",
+    "added": "2026-12-17",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "CPGLM: תהליך סוכני לניסוח הנחיות קליניות עם הקשר של הבדל מינימלי משמעותי",
+    "titleSrc": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+    "summary": "אב-טיפוס סוכני שמנסח הנחיות קליניות משליפת ראיות מניסויים ועד רשומות החלטה בסגנון GRADE. בשישה משימות ושמונה תצורות מודל, העקביות בין ראיות להמלצה עמדה על 100%, אך השימוש בהבדל מינימלי משמעותי (MID) עמד על 28.2% בלבד; ב-11 פלטים שנבדקו רק חמש מ-16 רשומות סף קושרו להמלצה. המחברים מדגישים שחלק מהבדיקות עדיין דורשות פרשנות מומחה, ומדובר בפרה-פרינט.",
+    "url": "https://arxiv.org/abs/2612.25099",
+    "topics": [
+      "research",
+      "ops"
+    ]
+  },
+  {
+    "id": "arxiv-2612-23415-hybrid-icd-coding-diagnostic",
+    "date": "2026-12-14",
+    "added": "2026-12-17",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "מבט אבחוני על קידוד ICD היברידי: הפער בין קודים נפוצים לנדירים",
+    "titleSrc": "Mind the Gap: A Diagnostic Study of Hybrid ICD Coding",
+    "summary": "מערכת היברידית בת שני שלבים לקידוד ICD נבדקה על MIMIC-III ו-MIMIC-IV, והצוואר בקבוק זוהה במאמת ה-LLM: הדיוק שלו קרוב לשיעור הבסיס של 0.19. התאוששות קודים נדירים עולה בכ-5 קודים שגויים על כל קוד נכון, ו-micro-F1 על קודים מחוץ לאימון הוא 0.085 ב-MIMIC-III ו-0.049 ב-MIMIC-IV, רחוק מרמת פריסה. המחברים ממליצים להשאיר מקודד אנושי בלולאה; פרה-פרינט ללא ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.23415",
+    "topics": [
+      "ops",
+      "research"
+    ]
+  },
+  {
+    "id": "google-research-planetary-resilience-disease-outbreaks",
+    "date": "2026-12-16",
+    "added": "2026-12-17",
+    "src": "Google Research",
+    "fam": "lab",
+    "title": "בניית חוסן פלנטרי מול התפרצויות מחלות",
+    "titleSrc": "Building planetary resilience against disease outbreaks",
+    "summary": "Google Research מציגה כלי Earth AI לחיזוי התפרצויות, ובהם מודל יסוד לדינמיקת אוכלוסיות עם הטמעות של 330 ממדים. בהתפרצות אבולה בקונגו נמצאו 48 יישובים חשופים ומעל 45,500 תושבים בסיכון; בחמישה חיזויים שבועיים הושג Recall@10 של 83.3%, כ-10 נקודות מעל בסיס בייסיאני שפורסם. הכלים ניסיוניים ופתוחים לשותפים בגישה מוקדמת, והתוצאות מדווחות על ידי Google עצמה.",
+    "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "mhra-business-plan-2026-27-ai-medtech",
+    "date": "2026-12-15",
+    "added": "2026-12-17",
+    "src": "MHRA",
+    "fam": "regulator",
+    "title": "תוכנית העבודה של MHRA ל-2026/27 כוללת חידוש הרגולציה של AI וטכנולוגיה רפואית",
+    "titleSrc": "MHRA published its Business Plan for 2026/2027",
+    "summary": "תוכנית העבודה השנתית הראשונה של אסטרטגיית 2030 של הרגולטור הבריטי מגדירה מחויבויות בהן יישום המלצות הנציבות הלאומית לרגולציה של AI בבריאות, שימוש בנתונים וכלי ניתוח לפיקוח על תרופות ומכשירים, וארגזי חול רגולטוריים. זו הצהרת כוונות ותכנון ולא כלל מחייב, ובדף שנסרק לא פורטו יעדים כמותיים או לוחות זמנים.",
+    "url": "https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
+    "topics": [
+      "national-strategies"
+    ]
+  },
+  {
+    "id": "health-data-hub-pret-pour-leeds-programme",
+    "date": "2026-12-15",
+    "added": "2026-12-17",
+    "src": "Health Data Hub",
+    "fam": "regulator",
+    "title": "פלטפורמת נתוני הבריאות הצרפתית משיקה תוכנית להיערכות לאיחוד נתוני הבריאות האירופי",
+    "titleSrc": "La Plateforme des données de santé lance le programme « Prêt pour l’EEDS » pour accompagner les détenteurs de données au règlement européen",
+    "summary": "התוכנית «Prêt pour l'EEDS» הושקה ב-15 בדצמבר באירוע של יותר מ-300 משתתפים, ותכין מחזיקי נתוני בריאות בצרפת לרגולציית ה-EHDS. בשלב הפיילוט 2026–2027 משתתפת קבוצה ראשונה של 17 גופים, ובהם AP-HP, מכון פסטר ו-Unicancer; הפריסה לכלל מחזיקי הנתונים מתוכננת ל-2028 ותלויה בפרסום אקטים מבצעיים של האיחוד. התוכנית כוללת מעל עשרה מודולים, בהם איכות נתונים ואינטראופרביליות.",
+    "url": "https://www.health-data-hub.fr/actualites/la-plateforme-des-donnees-de-sante-lance-le-programme-pret-pour-leeds-pour-accompagner",
+    "topics": [
+      "national-strategies",
+      "interop"
+    ]
+  },
+  {
+    "id": "statnews-epic-wisconsin-health-ai-sandbox",
+    "date": "2026-12-16",
+    "added": "2026-12-17",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "Epic השפיעה על ניסוח הצעת חוק בוויסקונסין לארגז חול לבינה מלאכותית בבריאות",
+    "titleSrc": "Epic's role in drafting state legislation on health AI pilots",
+    "summary": "לפי STAT, Epic הייתה קול משפיע בניסוח הצעת חוק בוויסקונסין הכוללת ארגז חול מוסדר בקלות לניסוי AI בהקשר קליני. מנהל מדיניות ה-AI של Epic אמר בפגישה ב-12 בנובמבר שהוא לא רוצה שלשום סוכנות תהיה זכות וטו, והציע שהארגז יפעל במנותק מרשויות הרישוי, ובהן מועצת הרופאים. הכתבה מאחורי חומת STAT+ והסיכום מבוסס על החלק הגלוי בלבד; ההצעה טרם הפכה לחוק.",
+    "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/",
+    "topics": [
+      "policy",
+      "ethics"
+    ]
   }
 ]
