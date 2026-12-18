@@ -8599,5 +8599,79 @@
       "policy",
       "ethics"
     ]
+  },
+  {
+    "id": "arxiv-2612-26470-cardioquery",
+    "date": "2026-12-16",
+    "added": "2026-12-18",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "CardioQuery: מודל יסוד לצורות גל לבביות שמשלים ערוצים חסרים של ECG, PPG ולחץ דם",
+    "titleSrc": "CardioQuery: A query-driven cardiovascular foundation model unifying waveform prediction and representation transfer",
+    "summary": "מודל יסוד בן 117 מיליון פרמטרים, שאומן מראש על 17.3 מיליון חלונות גל של ECG רב-מובילים, PPG ולחץ דם עורקי, ומבצע שבע משימות שחזור וחיזוי בין-מודלי באמצעות שאילתות מובנות. לפי המחברים, שחזור ECG של 12 מובילים משני מובילים בלבד העלה את ה-AUROC של מסווג קבוע מ-0.7255 ל-0.8701, וחיזוי לחץ הדם הגיע לשגיאה מוחלטת ממוצעת של 10.70 מ״מ כספית. פרה-פרינט שטרם עבר ביקורת עמיתים; מקור הנתונים החיצוניים אינו מפורט בתקציר.",
+    "url": "https://arxiv.org/abs/2612.26470",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "arxiv-2612-26808-medical-world-model",
+    "date": "2026-12-16",
+    "added": "2026-12-18",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "לקראת \"מודל עולם רפואי\": ארכיטקטורה בשלוש שכבות ומפת דרכים לתאומים דיגיטליים של מטופלים",
+    "titleSrc": "Towards a medical world model: architecture, roadmap and endgame",
+    "summary": "מאמר עמדה של קבוצה סינית-אמריקאית גדולה מציע להגדיר מודל עולם רפואי בשלוש שכבות: אינטראקטיבית (פגישות ופרוצדורות), מבנית (אנטומיה) ודינמית (פיזיולוגיה והתפתחות מחלה). היעד ארוך הטווח הוא תאום דיגיטלי לכל אדם שיחזה תוצאות טיפול לאורך ימים עד שנים, ויאפשר גם בדיקת סוכני AI בסביבה מדומה לפני פריסה. מדובר בהצעה קונספטואלית ובמפת דרכים, ללא הדגמה אמפירית או נתוני ביצועים; פרה-פרינט שטרם נבדק עמיתים.",
+    "url": "https://arxiv.org/abs/2612.26808",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "arxiv-2612-27064-trialcopilot",
+    "date": "2026-12-16",
+    "added": "2026-12-18",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "TrialCopilot: מערכת סוכנית שמתכננת ומריצה הדמיית ניסוי יעד על נתוני עולם אמיתי",
+    "titleSrc": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+    "summary": "מערכת של שבעה סוכנים אוטומטיים שמתכננת ומבצעת הדמיית ניסוי יעד מתוך השוואת טיפולים ותוצאה מוגדרות, כשכל חישוב ברמת המטופל נעשה מקומית ובאישור חוקר. על נתוני SEER (81,106 מטופלים) שחזרה המערכת מחקר פורסם באוסטאוסרקומה (עלייה של 4.53 נקודות אחוז בהישרדות ל-5 שנים עם כימותרפיה לפני ניתוח, רווח סמך 95%: -4.27 עד 10.94) ותכננה מחקר חדש בסרטן ריאה, שבו סגמנטקטומיה נקשרה ל-8.17 נקודות אחוז יותר תמותה ב-5 שנים לעומת לובקטומיה. התוצאות תואמות בקירוב ספרות קיימת; פרה-פרינט, בשני יישומים בלבד.",
+    "url": "https://arxiv.org/abs/2612.27064",
+    "topics": [
+      "research"
+    ]
+  },
+  {
+    "id": "ama-healthcare-ai-sandbox-core-elements",
+    "date": "2026-12-15",
+    "added": "2026-12-18",
+    "src": "American Medical Association",
+    "fam": "regulator",
+    "title": "ה-AMA מפרסם שישה אלמנטים מרכזיים לארגזי חול רגולטוריים של AI בבריאות, לקראת מושבי החקיקה של 2027",
+    "titleSrc": "AMA establishes core elements for healthcare AI regulatory sandboxes",
+    "summary": "נייר העמדה של מרכז הבריאות הדיגיטלית וה-AI של ה-AMA מציע למחוקקים במדינות ארה״ב שישה אלמנטים: מטרה ופיקוח, ממשל הכולל חברי ועדות רפואיות, דרישות ראיות לפי סיכון, הגנות מטופל שאי אפשר לוותר עליהן, ניטור והתערבות, ויציאה מוסדרת. לפי ה-AMA, יוטה היא המדינה הראשונה שהכריזה על משתתפים, ושש מדינות נוספות (אריזונה, קונטיקט, דלאוור, קנזס, טקסס ווויומינג) כבר חוקקו מסגרות; הארגון מדגיש שארגז חול אינו עוקף רישוי רופאים. מדובר בהמלצות של גוף מקצועי ולא בכלל מחייב.",
+    "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-establishes-core-elements-healthcare-ai-regulatory-sandboxes",
+    "topics": [
+      "policy",
+      "ethics"
+    ]
+  },
+  {
+    "id": "ehalsomyndigheten-national-digital-infrastructure-test",
+    "date": "2026-12-17",
+    "added": "2026-12-18",
+    "src": "E-hälsomyndigheten (שוודיה)",
+    "fam": "regulator",
+    "title": "שוודיה עוברת מתכנון לבדיקות בתשתית הדיגיטלית הלאומית לבריאות, בהכנה ל-EHDS",
+    "titleSrc": "Från planering till test – nästa steg mot nationell digital infrastruktur",
+    "summary": "סוכנות הבריאות הדיגיטלית השוודית פתחה סביבת בדיקות שבה ספקי שירות, ספקי מערכות וגורמים נוספים יכולים לחבר ולאמת את מערכותיהם מול רכיבי התשתית הלאומית, והשיקה פורטל עם הנחיות, תיעוד והדרכה. חמישה רכיבים לאומיים נקובים: קטלוג ספקים, קטלוג כתובות שירות, אינדקס נתוני מטופל, פונקציית נציגות ופונקציית חסימת גישה. הרכיבים הראשונים אמורים לעלות לאוויר ב-2027; ההודעה אינה מזכירה AI או FHIR, ותקנות הביצוע של האיחוד וחקיקה שוודית עדיין בתהליך.",
+    "url": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/fran-planering-till-test--nasta-steg-mot-nationell-digital-infrastruktur-for-halsa-vard-och-omsorg",
+    "topics": [
+      "national-strategies",
+      "interop"
+    ]
   }
 ]
