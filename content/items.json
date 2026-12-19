@@ -8673,5 +8673,80 @@
       "national-strategies",
       "interop"
     ]
+  },
+  {
+    "id": "google-research-model-specializer-clinical-nlp",
+    "date": "2026-12-18",
+    "added": "2026-12-19",
+    "src": "Google Research",
+    "fam": "lab",
+    "title": "Google Research: Model Specializer, מערכת סוכנים שמתאימה מודלי שפה לנתונים של מומחי תחום, נבדקה על משימות קליניות",
+    "titleSrc": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "summary": "המערכת הניסיונית משתמשת בסוכני AI אוטונומיים כדי לבדוק נתונים, לייעל פרומפטים ולבצע כוונון עדין, עם סוכן מבקר שמאמת את תוצאות הסוכנים האחרים. ב-76% מההרצות הביצועים השתפרו (בממוצע +11.7 נקודות במודלים פתוחים ו-+7.5 ב-API), ובמשימת אימות טענות קליניות (MedFact) ה-F1 עלה מ-53.0% ל-72.6%; גם בהתאמת מטופלים למחקרים (TrialGPT) נרשם שיפור של 8.1 נקודות. ההערכה נעשתה בסביבה מדומה עם משתמשים מדומים בלבד; זהו אב-טיפוס מחקרי ולא מוצר קליני, ולא מיועד להכרעות קליניות.",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "topics": [
+      "research",
+      "foundation-models"
+    ]
+  },
+  {
+    "id": "arxiv-clinical-arena-ai-assistant-guidelines-rct",
+    "date": "2026-12-17",
+    "added": "2026-12-19",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "ניסוי מוצלב אקראי בבריטניה: עוזר AI מול חיפוש ידני בהנחיות קליניות אצל 156 רופאים",
+    "titleSrc": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+    "summary": "156 רופאים בבריטניה (בהם 60 רופאי משפחה ו-68 מתמחים) ענו על שישה תרחישים כתובים, שלושה עם עוזר AI ושלושה בחיפוש ידני. תשובות נכונות במלואן היו 58% עם העוזר לעומת 46% (OR 1.78), תשובות לא בטוחות 3.3% לעומת 7.6%, וזמן החציוני 121 שניות לעומת 158. הסייגים: מדובר בפרה-פרינט, בתרחישים כתובים ולא בפרקטיקה אמיתית, ונתוני הזמן נשמרו רק ב-54% מהתשובות בגלל תקלת שעון.",
+    "url": "https://arxiv.org/abs/2612.29127",
+    "topics": [
+      "research",
+      "adoption"
+    ]
+  },
+  {
+    "id": "arxiv-clintrace-clinical-reasoning-benchmark",
+    "date": "2026-12-17",
+    "added": "2026-12-19",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "ClinTRACE: בנצ'מארק חדש לחשיבה קלינית ככל שמצטבר מידע, ו-11 מודלים נבדקו",
+    "titleSrc": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+    "summary": "הבנצ'מארק כולל 1,464 מקרים פומביים עם 84,044 צעדי חשיבה אטומיים, ועוד 184 מקרים לא פומביים להערכה, בחמש משימות. המודל המוביל השיג 76.7% דיוק אבחנתי ב-top-5 אך רק 33.3% בשלמות החשיבה. מקרי ההערכה אינם פומביים ולכן לא ניתן לשחזר אותם באופן עצמאי, והעבודה היא פרה-פרינט שטרם עברה ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.29148",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-medicinequad-open-ended-medication-qa",
+    "date": "2026-12-17",
+    "added": "2026-12-19",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "MedicineQuAD: בנצ'מארק של 17,592 שאלות ותשובות על תרופות, מבוסס חומרי הרשות האוסטרלית TGA",
+    "titleSrc": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+    "summary": "החוקרים בנו מאגר של 17,592 זוגות שאלה-תשובה על 1,466 תרופות, עם שש שאלות סטנדרטיות לכל תרופה ותשובות ייחוס קצרות וארוכות, והעריכו 16 מודלי שפה בהנחיה אפסית ב-14 מדדים. לפי התקציר, מודלים רבים עדיין מוגבלים בספציפיות לתחום, בעקביות עובדתית ובהנמקה קריטית-בטיחות, אך אין בתקציר ציונים לפי מודל. המאגר מוגבל למידע על תרופות ממקור רגולטורי אחד ואינו מעיד על תחומים רפואיים אחרים; זו פרה-פרינט.",
+    "url": "https://arxiv.org/abs/2612.28533",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "jama-netw-open-llm-qualitative-research-review",
+    "date": "2026-12-14",
+    "added": "2026-12-19",
+    "src": "JAMA Network Open",
+    "fam": "journal",
+    "title": "סקירה שיטתית ב-JAMA Network Open: מודלי שפה בניתוח איכותני, כשכשליש מ-107 המחקרים בבריאות ובסיעוד",
+    "titleSrc": "Large Language Models in Qualitative Research: A Systematic Review",
+    "summary": "הסקירה כללה 107 מחקרים מ-32 מדינות; 31.8% מהם בתחומי הבריאות והסיעוד, ומודלי GPT הופיעו ב-86.9%. בעוד ש-34.6% דיווחו ביצועים טובים על תוכן גלוי, 20.6% דיווחו על הזיות ו-21.5% על חוסר יציבות בפלט, ורק 7.5% השתמשו בתהליך אוטומטי לגמרי. הסייג העיקרי: שיטות ההערכה במחקרים שונות מאוד, הסקירה לא נרשמה מראש, ושיעור ההזיות כנראה מוערך בחסר; המחברים ממליצים על פיקוח אנושי.",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857977",
+    "topics": [
+      "research",
+      "ethics"
+    ]
   }
 ]
