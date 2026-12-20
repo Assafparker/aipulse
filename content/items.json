@@ -8748,5 +8748,51 @@
       "research",
       "ethics"
     ]
+  },
+  {
+    "id": "nnu-kaiser-nurses-strike-notice-unsafe-ai",
+    "date": "2026-12-11",
+    "added": "2026-12-20",
+    "src": "National Nurses United",
+    "fam": "press",
+    "title": "אחיות Kaiser Permanente הודיעו על שביתה של יומיים בעקבות שימוש ב-AI שלטענתן אינו בטוח",
+    "titleSrc": "Kaiser Permanente nurses give notice they plan to hold two-day strike over unsafe A.I.",
+    "summary": "איגוד האחיות הקליפורני (CNA) מסר הודעת שביתה עבור כ-25,000 אחיות ואחיות מוסמכות ב-22 מתקני Kaiser, מ-21 בדצמבר בשעה 7:00 ועד 23 בדצמבר. האיגוד דורש הגנה חוזית על נתוני אחיות ומטופלים, הגבלת האחריות האישית של אחיות בשל טכנולוגיה לא בדוקה, ומעדיף להשקיע בתקני סיעוד על פני AI; לטענתו, במשא ומתן מאז יולי כמעט שלא היה שינוי. מדובר בגרסת האיגוד: Kaiser, לפי דיווחי התקשורת, טוענת ש\"AI אינו מספק טיפול סיעודי ואינו מחליף שיקול דעת קליני\" ושהעקרונות כבר כלולים בחוזה.",
+    "url": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
+    "topics": [
+      "ethics",
+      "adoption"
+    ]
+  },
+  {
+    "id": "arxiv-dialog-deid-clinical-interview-transcription",
+    "date": "2026-12-17",
+    "added": "2026-12-20",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "DIALOG DeID: תמלול ראיונות קליניים עם הבחנה בין דוברים והסרת פרטים מזהים, מעבר למדד WER",
+    "titleSrc": "DIALOG DeID: Role and Privacy Aware Transcription for Clinical Interviews Beyond WER",
+    "summary": "הפרה-פרינט בוחן תמלול אוטומטי של ראיונות קליניים בבנצ'מרק PSYCHS-Bench. שיעור שגיאות המילים הטוב ביותר עמד על 13.3, אך כששגיאות מחושבות לפי הדובר (sWER) הוא עלה ל-33.1, ובביקורת סמנטית נמצאו איבודי רמזים ב-20%–24% מהקטעים והיפוכי שלילה ב-2%–4%. הסייג: התקציר מתבסס על בנצ'מרק אחד, אין בו מספר הקטעים שנבדקו, והעבודה טרם עברה ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.28286",
+    "topics": [
+      "ambient",
+      "mental",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-omni-psybench-multi-session-counseling",
+    "date": "2026-12-17",
+    "added": "2026-12-20",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "Omni-PsyBench: בנצ'מרק סינית לייעוץ CBT רב-מפגשי, ומודלי חזית מדורגים גבוה באמפתיה אך נמוך במיומנויות CBT",
+    "titleSrc": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+    "summary": "החוקרים בנו מטופל מדומה עם זיכרון מתמשך ומצבים רגשיים וקוגניטיביים משתנים לאורך מפגשי CBT, והעריכו 22 מודלי טקסט ו-11 מערכות דיבור. לפי התקציר, מודלי חזית קיבלו ציון גבוה באמפתיה ונמוך יחסית במיומנויות CBT, ומערכות דיבור מובנות עדיין מפגרות אחרי שרשרת טקסט-לדיבור. הסייג: המטופל מדומה, הבנצ'מרק בסינית בלבד והשיפוט אוטומטי, ולכן אין זו עדות לביצועים מול מטופלים אמיתיים; זו פרה-פרינט.",
+    "url": "https://arxiv.org/abs/2612.28948",
+    "topics": [
+      "mental",
+      "research"
+    ]
   }
 ]
