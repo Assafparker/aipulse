@@ -8794,5 +8794,35 @@
       "mental",
       "research"
     ]
+  },
+  {
+    "id": "arxiv-medagentcheck-llm-judge-audit-medical-agent-benchmarks",
+    "date": "2026-12-17",
+    "added": "2026-12-21",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "ביקורת על בנצ'מרקים של סוכני AI רפואיים: שופטי LLM מסכימים זה עם זה, אך פחות עם מומחים",
+    "titleSrc": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+    "summary": "שני מקודדי LLM ממשפחות מודלים שונות דירגו 44 בנצ'מרקים של סוכנים קליניים לפי רשימת בדיקה בת 25 סעיפים (MedAgentCheck). ההסכמה בין המקודדים הייתה גבוהה (קאפה 0.71), אך מול מומחים ירדה ל-0.25–0.29 באותו מדד. מ-13 בנצ'מרקים סטטיים, 16.7% מהתאים קיבלו קרדיט על סעיפי סוכן. הסייג: המחברים מגדירים את הכלי כחקרני, ההשוואה לאחר מעשה ואינה מוכיחה אילו תוויות נכונות; זו פרה-פרינט.",
+    "url": "https://arxiv.org/abs/2612.27710",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "ieee-sps-nightingale-ai-multimodal-health-foundation-model",
+    "date": "2026-12-02",
+    "added": "2026-12-21",
+    "src": "IEEE Signal Processing Society",
+    "fam": "press",
+    "title": "Nightingale AI: מודל יסוד רב-מודלי לבריאות על אותות ביולוגיים, הדמיה ומסלולים קליניים, פרויקט דגל בריטי",
+    "titleSrc": "Nightingale AI: Building a Multimodal Health Foundation Model on Biosignals, Imaging, and Clinical Trajectories",
+    "summary": "הפרויקט, בהובלת Imperial College London, זכה ליותר ממיליון שעות GPU (שקול H100) על Isambard-AI, והוא מכוון לרשומות של כ-65 מיליון אנשים ב-NHS. במבחן ילדים, התאמת מודל שאומן על טיפול נמרץ למבוגרים עם 100 אשפוזי ילדים שיפרה את ה-AUROC לתמותה ב-0.14–0.17 לעומת אימון מאפס. הסייג: הכותבים הם חלק מהפרויקט, חלק מהיעדים (מאות מיליוני רשומות עד 2029–2030) הם כוונות ולא תוצאות, והתוצאות הקליניות נשענות בעיקר על פרה-פרינטים.",
+    "url": "https://signalprocessingsociety.org/our-story/news-updates/2026/12/nightingale-ai-building-multimodal-health-foundation-model-biosignals-imaging-and-clinical",
+    "topics": [
+      "foundation-models",
+      "national-strategies"
+    ]
   }
 ]
