@@ -8824,5 +8824,50 @@
       "foundation-models",
       "national-strategies"
     ]
+  },
+  {
+    "id": "arxiv-rigi-1-hill-climbing-medicine-open-weight-medical-model",
+    "date": "2026-12-18",
+    "added": "2026-12-22",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "RIGI-1: מודל רפואי פתוח-משקולות (122B) שמגיע לפער של 1.4 נקודות ממודל הצמרת בתשעה בנצ'מרקים רפואיים",
+    "titleSrc": "RIGI-1: Hill-Climbing Medicine",
+    "summary": "המחברים אימנו מודל בן 122 מיליארד פרמטרים על בסיס Qwen3.5-122B בלמידת חיזוק סוכנית על פני יותר מ-500 אלף משימות רפואיות מוערכות אוטומטית. הציון הממוצע בתשעה בנצ'מרקים עלה מ-64.4 ל-72.9, כ-1.4 נקודות מתחת למודל המוביל בהשוואה שלהם, בעלות הערכת שירות של כ-1/15. הסייג: כל הנתונים דיווח עצמי בפרה-פרינט שלא עבר ביקורת עמיתים, רק שבעה מהבנצ'מרקים ציבוריים, והאימון נשען על רשומות מדומות ללא אימות מול תוצאות קליניות.",
+    "url": "https://arxiv.org/abs/2612.30445",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "arxiv-ask-less-ask-right-multi-turn-history-taking-clinical-llm-agents",
+    "date": "2026-12-18",
+    "added": "2026-12-22",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "לקיחת אנמנזה רב-תורית: דיוק סוכני LLM קליניים צונח מ-85% ל-40% כשעוברים משאלות רב-ברירה לשיחה חופשית",
+    "titleSrc": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+    "summary": "במחקר על 1,389 מקרים (1,269 מ-MedQA ו-120 מ-NEJM) ירד הדיוק של סוכן יחיד מ-85.0% ל-39.8% במעבר מחידון רב-ברירה לאיסוף היסטוריה בשיחה חופשית; במערך רב-סוכנים הירידה הייתה מ-84.6% ל-46.4%. הפער הקטן יותר מיוחס לחשיפת שיעור גבוה יותר של עובדות מהמטופל המדומה. הסייג: מטופלים מדומים ולא אמיתיים, פרה-פרינט (גרסה 1) ללא ביקורת עמיתים, והשיפורים המוצעים נותרו בגדר רעיונות לעבודה עתידית.",
+    "url": "https://arxiv.org/abs/2612.30413",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "statnews-radiologist-before-you-upload-your-mri-to-an-ai-chatbot",
+    "date": "2026-12-18",
+    "added": "2026-12-22",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "רדיולוג מזהיר: זמני המתנה ארוכים מדחפים מטופלים להעלות MRI לצ'אטבוטים כלליים, עם אזעקות שווא והחמצות",
+    "titleSrc": "I'm a radiologist. Before you upload your MRI to an AI chatbot, read this",
+    "summary": "מאמר דעה של הרדיולוג Corbin Pomeranz טוען שזמני ההמתנה להדמיה הוכפלו מאז 2014 ושנפח הבדיקות עולה כ-5% בשנה, ולכן מטופלים פונים לצ'אטבוטים כלליים. הוא מביא מקרים שבהם צ'אטבוט פירש נגע שפיר כחשש לסרטן ובלבול בין איברים, ומציע בעיקר כלי AI ייעודיים מאושרי FDA לטריאז' ולזיהוי ממצאים מקריים. הסייג: זו חוות דעת ולא מחקר שיטתי; הדוגמאות אנקדוטליות, לא צוינו גרסאות המודלים, והנתונים הסטטיסטיים הם משניים ולא אומתו.",
+    "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/",
+    "topics": [
+      "imaging",
+      "ethics"
+    ]
   }
 ]
