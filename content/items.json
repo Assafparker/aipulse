@@ -8869,5 +8869,35 @@
       "imaging",
       "ethics"
     ]
+  },
+  {
+    "id": "arxiv-interrai-clinical-summary-generation-llm-quality-safety-equity",
+    "date": "2026-12-21",
+    "added": "2026-12-23",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "סיכומים קליניים מהערכות interRAI ב-GPT-4.1: העשרת הנתונים העלתה את האיכות בכ-9% והורידה הזיות משמעותיות ב-35%–39%",
+    "titleSrc": "Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity",
+    "summary": "GPT-4.1 הפיק 560 סיכומים עבור 80 מטופלים (טיפול בית ומוסדות סיעודיים בניו זילנד), ועוד 40 מטופלים לניתוח הטיה. העשרת הקלט בספר קודים העלתה את איכות הסיכום הממוצעת בכ-9% (ל-3.82 מתוך 5 בטיפול בית ול-3.92 במוסדות) והפחיתה הזיות משמעותיות ב-35%–39%; RAG לא הוסיף תועלת עקבית, ומומחים מצאו שהוא משלים פערים בהנחות סבירות אך לא מאומתות. לא זוהתה הטיה שיטתית בין מטופלי מאורי לאירופאים, אך המדגם קטן (40), נבדק מודל יחיד, והעבודה פרה-פרינט ללא ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.34436",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "medrxiv-agentic-vs-conventional-rag-cancer-navigation-support-resources",
+    "date": "2026-12-22",
+    "added": "2026-12-23",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "RAG סוכני מול קונבנציונלי בהכוונת חולי סרטן למשאבי תמיכה: Recall@3 של 84.7% לעומת 64.0%",
+    "titleSrc": "Agentic vs Conventional Retrieval-Augmented Generation for Recommending Support Resources in Cancer Navigation",
+    "summary": "במחקר ב-BC Cancer שבקולומביה הבריטית, על מאגר של 888 משאבי תמיכה שנאספו ידנית, עוזר סוכני הגיע ל-Recall@3 של 84.7% לעומת 64.0% ב-RAG רגיל (פער של 20.7 נקודות), ול-Hit@1 של 92.0% לעומת 79.0%. שלב אימות באמצעות LLM תרם את השיפור הבודד הגדול ביותר (7.3 נקודות). הסייגים: מרכז יחיד, 100 שאלות הפיתוח שימשו גם לפיתוח הצנרת ולכן התוצאות עלולות להיות אופטימיות, הדיוק ירד ב-6.9 נקודות בשאילתות בסגנון חיפוש, והקוד אינו פומבי; פרה-פרינט.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371203v1",
+    "topics": [
+      "research",
+      "ops"
+    ]
   }
 ]
