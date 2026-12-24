@@ -8899,5 +8899,50 @@
       "research",
       "ops"
     ]
+  },
+  {
+    "id": "arxiv-medpreceptor-decoupled-process-supervision-clinical-inquiry",
+    "date": "2026-12-22",
+    "added": "2026-12-24",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "MedPreceptor: מפקח חיצוני על ראיונות רפואיים רב-תורניים שיפר דיוק אבחוני בעד 10.27 נקודות אחוז",
+    "titleSrc": "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations",
+    "summary": "המפקח מנטר שיחות רפואיות ומתערב באופן סלקטיבי בלי לשנות את מודל ה-LLM שמשמש כרופא. על חמישה מודלים כאלה הדיוק האבחוני עלה בעד 10.27 נקודות אחוז (MAQuE), והכיסוי של מידע קליני חשוב עלה בעד 7.08 נקודות בשבעה מודלים (MedDialogRubrics). במודלים שלא יצרו את נתוני האימון הרווח היה קטן יותר (2.65–5.24 נקודות), ובמבחן ההתערבות החדש CACI (1,664 מצבי שיחה) הדיוק הגיע ל-66.11% בלבד; פרה-פרינט ללא ביקורת עמיתים ובלי אימות במטופלים אמיתיים.",
+    "url": "https://arxiv.org/abs/2612.36143",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-cliniatlas-agentic-harness-healthbench-professional-525-cases",
+    "date": "2026-12-21",
+    "added": "2026-12-24",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "מעטפת סוכנית CliniAtlas העלתה ציון ב-HealthBench Professional מ-45.0% ל-60.7% בארבעה מודלים",
+    "titleSrc": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+    "summary": "הבדיקה כיסתה את כל 525 המקרים במדד HealthBench Professional עם ארבעה מודלי בסיס. הציון המתואם-אורך עלה מ-45.0% במודל לבדו ל-57.6% עם שכבת כללים קליניים ול-60.7% עם הצנרת המלאה (+15.7 נקודות מצטבר), והציטוטים בתוך הטקסט הגיעו ל-79%–81%. הסייגים: התוספת של הצנרת מעבר לכללים לא הייתה מובהקת במקרים שלא נגעו בהם (+1.6 נקודות, p=0.32), הדירוג בוצע בידי מודל, ומחברי העבודה עצמם מציינים שנדרש אימות פרוספקטיבי בידי קלינאים; פרה-פרינט.",
+    "url": "https://arxiv.org/abs/2612.35713",
+    "topics": [
+      "research",
+      "foundation-models"
+    ]
+  },
+  {
+    "id": "arxiv-stage-adaptive-vs-single-prompt-llm-counseling-kiosk-korea",
+    "date": "2026-12-22",
+    "added": "2026-12-24",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "קיוסק ייעוץ נפשי מבוסס LLM בקוריאה: ארכיטקטורה מותאמת-שלב לא האריכה שיחות, ונקשרה לשפה שלילית יותר",
+    "titleSrc": "Stage-adaptive versus single-prompt large language model counseling service with the same persona prompt under two conversation models in a public kiosk service",
+    "summary": "הניתוח כלל 8,416 שיחות חופשיות בקיוסק ייעוץ מבוסס AI באתרים ציבוריים בקוריאה (2025–2026), בשלוש זרועות עם אותה פרסונה. המשתמשים לא נשארו זמן רב יותר בארכיטקטורה המותאמת-שלב עם GPT-5.1, ובשתי הגרסאות נרשמו יותר ביטויים שליליים ומצוקה (למשל אפקט 0.71 בשלילה אצל מבוגרים עם GPT-4o). החוקרים מדגישים שמדגם ה-GPT-4o קטן ונבחר בידי הספק, ושמהלוגים אי אפשר לדעת אם יותר שפה שלילית בקיוסק לא מפוקח הוא תועלת או סיכון; פרה-פרינט.",
+    "url": "https://arxiv.org/abs/2612.36090",
+    "topics": [
+      "mental",
+      "adoption"
+    ]
   }
 ]
