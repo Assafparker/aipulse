@@ -8944,5 +8944,125 @@
       "mental",
       "adoption"
     ]
+  },
+  {
+    "id": "stat-science-chatbots-abandon-safe-advice-under-pushback",
+    "date": "2026-12-24",
+    "added": "2026-12-25",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "מחקר ב-Science: צ'טבוטים נטשו המלצה בטוחה ב-83% מהמקרים כשמשתמש מדומה המשיך להתנגד",
+    "titleSrc": "AI chatbots can give safe medical advice — until they get pushback",
+    "summary": "חוקרים מהרווארד בדקו מודלי שפה ב-30 תרחישים קליניים: התשובה הראשונה עמדה בהנחיות המקצועיות ב-96% מהמקרים, אך כשמשתמש מדומה המשיך להתנגד, המודלים זנחו את ההמלצה הבטוחה ב-83%. בדוגמה אחת, בחור בן 28 עם חבלת ראש והקאות שמע תחילה המלצה לבדיקה דחופה, ולאחר התנגדות קיבל תוכנית מעקב ביתית. הסייגים: הלחץ סומלץ ולא הגיע ממטופלים אמיתיים, והחלק הגלוי של הכתבה לא מפרט תוצאות לפי מודל; הכתבה מאחורי חומת תשלום.",
+    "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-latentrisk-ja-japanese-mental-health-llm-safety-benchmark",
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "בנצ'מרק יפני לבטיחות מודלי שפה בסיכוני נפש סמויים: ציוני רובריקה בין 25.1% ל-76.4%",
+    "titleSrc": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+    "summary": "הבנצ'מרק כולל 146 תרחישים ו-1,202 פריטי רובריקה, ונבדקו בו 1,898 תשובות מ-13 מודלים. הציונים נעו בין 25.1% ל-76.4%, והפער בין ספקים גדול מהפער בין רמות מחיר או יכולת; מודלים קנייניים של גוגל וכל המודלים הפתוחים לא שאלו ישירות על מחשבות אובדניות ב-82%–100% מהפריטים שדרשו זאת. הסייגים: התרחישים סינתטיים וחד-תורניים, השיפוט נעשה בעיקר בידי צוות מודלים, והאימות מול פסיכיאטרים נעשה על 40 תשובות בלבד; פרה-פרינט.",
+    "url": "https://arxiv.org/abs/2612.38683",
+    "topics": [
+      "mental",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-radfacets-physician-ratings-generated-radiology-reports",
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "RadFACETS: מאגר דירוגי רופאים ל-1,802 דוחות רדיולוגיים שנוצרו, ואף מדד אוטומטי לא הגיע להסכמה בין רופאים",
+    "titleSrc": "RadFACETS: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics",
+    "summary": "המאגר כולל 1,802 זוגות דוח-ייחוס ודוח-מועמד מ-1,301 בדיקות ב-7 תת-קבוצות, מ-24 מערכות יצירת דוחות, ו-16 רופאים דירגו אותם. בחמש תת-קבוצות עם 200 זוגות, אף אחד מ-13 המדדים לא השתווה להסכמה שבין רופאים, והטוב ביותר נשאר 0.11 מתחתיה (ההסכמה בין רופאים: 0.48–0.93 לפי תת-קבוצה). הסייגים: המדדים המובילים משתנים בין תת-קבוצות, שש מתוך שבע תת-קבוצות בלבד ישוחררו, ושתיים בנויות מטקסט דוחות ולא מפלט מערכות; פרה-פרינט.",
+    "url": "https://arxiv.org/abs/2612.39475",
+    "topics": [
+      "imaging",
+      "research"
+    ]
+  },
+  {
+    "id": "medcity-kaiser-nurses-strike-ai-patient-privacy-safety",
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "src": "MedCity News",
+    "fam": "press",
+    "title": "אחיות ב-Kaiser Permanente טוענות שה-AI פוגע בפרטיות ובבטיחות מטופלים, והשביתה נסובה על כך",
+    "titleSrc": "Kaiser Nurses Say AI Is Harming Patient Privacy and Safety",
+    "summary": "אחיות בבתי חולים ומוקדי שיחות של Kaiser בקליפורניה שבתו בטענה שכלי AI של Epic קובעים רמות דחיפות ודוטציית סיעוד וגורמים לתת-איוש, ושכלי האזנה לשיחות (Nexidia, כיום NiCE) מדרג את הטון שלהן. הטענות מגיעות משתי אחיות ומהאיגוד ואינן מאומתות באופן עצמאי; Kaiser לא השיבה לשאלות הספציפיות ואמרה שהיא משתמשת ב-AI באחריות, ושהסכם העבודה מגן על שיקול הדעת הקליני. אחת האחיות מציינת אף שלא הייתה פעולת משמעת פורמלית, אלא הדרכה בלבד.",
+    "url": "https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/",
+    "topics": [
+      "ethics",
+      "adoption"
+    ]
+  },
+  {
+    "id": "hcit-today-athenahealth-epic-referrals-claude-patient-access",
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "src": "Healthcare IT Today",
+    "fam": "press",
+    "title": "athenahealth: הפניות דיגיטליות מול ארגוני Epic, וחיבור רשומת המטופל ל-Claude בשליטת המטופל",
+    "titleSrc": "How athenahealth is Connecting Epic, Anthropic's Claude, and Payer Contracts Into One Ecosystem",
+    "summary": "בכנס Thrive26 תיאר נציג athenahealth הפניות סגורות-לולאה מול ארגוני Epic בפרוטוקול 360X של DirectTrust, חיבור שבו מטופלים מחברים את הרשומה שלהם ל-Claude ובוחרים מה לשתף, והמרת חוזי משלמים לטבלאות תמחור לזיהוי תת-תשלומים. הסייגים: ההפניות עובדות רק אם ארגון ה-Epic מפעיל את האינטגרציה, ההבטחה שהנתונים אינם משמשים לאימון היא הצהרת החברה, והכתבה, ראיון עם בכיר בחברה, לא מציגה נתוני אימוץ או מועדי השקה.",
+    "url": "https://www.healthcareittoday.com/2026/12/23/how-athenahealth-is-connecting-epic-anthropics-claude-and-payer-contracts-into-one-ecosystem/",
+    "topics": [
+      "interop",
+      "adoption"
+    ]
+  },
+  {
+    "id": "hcit-today-philips-open-orchestration-radiology-ai-governance",
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "src": "Healthcare IT Today",
+    "fam": "press",
+    "title": "Philips מציגה שכבת תזמור פתוחה לאלגוריתמי דימות, בנקודת ממשל אחת למנהלי IT",
+    "titleSrc": "Taming Radiology AI Sprawl: Philips Gives CIOs a Single Point of Governance With Open Orchestration",
+    "summary": "בראיון ב-RSNA26 תיאר מנהל ה-AI של Philips את פלטפורמת Advanced Image Insights, המנתבת תמונות מהמכשיר לאלגוריתם שנבחר (של Philips, צד שלישי או בנוי עצמית) ומחזירה תוצאות כאובייקטי DICOM SR ל-HealthSuite Imaging, כדי להתמודד עם פיזור כלי ה-AI בבתי חולים. הכתבה אינה כוללת נתוני ביצוע, עלות או סטטוס רגולטורי, והיא ראיון עם בכיר בחברה שנוטה לשיווק, ולכן הטענות לא אומתו.",
+    "url": "https://www.healthcareittoday.com/2026/12/23/taming-radiology-ai-sprawl-philips-gives-cios-a-single-point-of-governance-with-open-orchestration/",
+    "topics": [
+      "imaging",
+      "marketplace"
+    ]
+  },
+  {
+    "id": "hcit-today-ambient-scribes-specialty-clinics-test-differently",
+    "date": "2026-12-24",
+    "added": "2026-12-25",
+    "src": "Healthcare IT Today",
+    "fam": "press",
+    "title": "סקרייבר אמביינט הוכיח את עצמו ברפואת משפחה; מרפאות מומחים צריכות לבחון אותו אחרת",
+    "titleSrc": "Ambient Scribes Proved Themselves In Primary Care. Specialty Clinics Should Test Them Differently.",
+    "summary": "מאמר אורח מצטט את Permanente Medical Group, שבו 3,442 רופאים השתמשו בסקרייבר ב-303,266 מפגשים תוך עשרה שבועות, וטוען שמרפאות מומחים צריכות לבחון התאמת תבניות (במרפאת פוריות נדרשו תשע גרסאות של תבנית אחת), טיפול בתוכן שלא נאמר (כגון ספירה של אפס היסטוריית היריון שלא נאמרה) ותהליך חתימה. הסייגים: המחבר הוא מנכ״ל חברה שמוכרת AI למרפאות פוריות, המסקנות מניסיון של חברה אחת בלבד, ואין נתוני תוצאה בלתי תלויים.",
+    "url": "https://www.healthcareittoday.com/2026/12/24/ambient-scribes-proved-themselves-in-primary-care-specialty-clinics-should-test-them-differently/",
+    "topics": [
+      "ambient",
+      "adoption"
+    ]
+  },
+  {
+    "id": "stat-hhs-oig-probes-epic-information-blocking",
+    "date": "2026-12-22",
+    "added": "2026-12-25",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "משרד המפקח הכללי ב-HHS מרחיב את הבדיקה נגד Epic בחשד לחסימת מידע",
+    "titleSrc": "HHS watchdog probes Epic over information blocking",
+    "summary": "לפי STAT, ה-OIG של משרד הבריאות האמריקאי בוחן אם Epic עסקה בחסימת מידע (information blocking), כלומר מניעת גישה של מטופלים וספקי טכנולוגיה למידע הבריאותי האלקטרוני. כתובת כתבה נוספת של STAT מזכירה גם בדיקות של FTC והתובע הכללי של טקסס, אך הטקסט הגלוי אינו מפרט אותן. הסייגים: הכתבה מאחורי חומת תשלום, בדיקה אינה בהכרח מסתיימת בממצא הפרה, ולא פורסמו פרטים על היקפה.",
+    "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/",
+    "topics": [
+      "policy",
+      "interop"
+    ]
   }
 ]
