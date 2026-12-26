@@ -9064,5 +9064,80 @@
       "policy",
       "interop"
     ]
+  },
+  {
+    "id": "stat-ai-health-history-portability-mandl",
+    "date": "2026-12-23",
+    "added": "2026-12-26",
+    "src": "STAT News",
+    "fam": "press",
+    "title": "מאמר דעה: היסטוריית הבריאות שנבנית בשיחות עם צ'אטבוט צריכה להיות חלק מהתיק הרפואי ובשליטת המטופל",
+    "titleSrc": "Your AI remembers your health history. Can you take it with you?",
+    "summary": "קנת' מנדל מבית החולים לילדים בבוסטון טוען שמידע שנצבר בשיחות מטופלים עם בינה מלאכותית ('נתוני אינטראקציה רפואית') צריך להיות נגיש להם, ושמערכות בריאות צריכות ממשקים שיקלטו אותו, על בסיס תקנים פתוחים. הוא מציין שכשליש מהמבוגרים בארה\"ב השתמשו בצ'אטבוט למידע בריאותי בשנה האחרונה (לפי KFF) ושמידע שעובר מה-EHR לפלטפורמות צרכניות בדרך כלל יוצא מהגנת HIPAA. זהו מאמר דעה של המחבר ולא מחקר, ואין בו נתוני תוצאה.",
+    "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/",
+    "topics": [
+      "interop",
+      "ethics"
+    ]
+  },
+  {
+    "id": "hit-today-ellipsis-health-70m-superdial-38m",
+    "date": "2026-12-24",
+    "added": "2026-12-26",
+    "src": "Healthcare IT Today",
+    "fam": "press",
+    "title": "גיוסי הון: Ellipsis Health גייסה 70 מיליון דולר וסופרדיאל 38.5 מיליון דולר לסוכני AI בבריאות",
+    "titleSrc": "SuperDial Raises $38.5M | Ellipsis Health Raises $70 Million Series B",
+    "summary": "Ellipsis Health גייסה 70 מיליון דולר בסבב B בהובלת CVS Health Ventures ו-Salesforce, להרחבת מוצר ה-Sage שמתקשר למטופלים כדי לסגור פערי טיפול. SuperDial גייסה 38.5 מיליון דולר (הון וחוב) לסוכני AI לשיחות מול חברות ביטוח, ומדווחת על למעלה מ-11 מיליון שיחות. הנתונים מדווחים עצמית מתוך הודעות לעיתונות, ללא שווי חברה ולא נתוני תוצאה.",
+    "url": "https://www.healthcareittoday.com/2026/12/24/superdial-raises-38-5m-ellipsis-health-raises-70-million-series-b/",
+    "topics": [
+      "funding",
+      "ops"
+    ]
+  },
+  {
+    "id": "arxiv-2612-40628-blindspot-ehr-omissions",
+    "date": "2026-12-25",
+    "added": "2026-12-26",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "BlindSpot: מדד אוטומטי לשגיאות השמטה של מודלי שפה בתיקים רפואיים אלקטרוניים",
+    "titleSrc": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+    "summary": "החוקרים בנו כלי פתוח שמייצר שאלות ורובריקות על 137 תיקים רפואיים ודירג 18 מודלים; הדירוג תאם מדד שנבנה בידי רופאים (קורלציית ספירמן 0.95). 74% מההשמטות חסרו הן בטקסט והן בציטוטים, והמודל הטוב ביותר השמיט 0.47 פריטים להוראה, כשהורדת ההשמטות עלתה כפי 40 בעלות ההרצה. פרה-פרינט שלא עבר ביקורת עמיתים, עם מדד השוואה קליני קטן (37 הוראות) וקשרי חברות מסחריות בין המחברים.",
+    "url": "https://arxiv.org/abs/2612.40628",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-2612-40022-icd-code-shortcuts",
+    "date": "2026-12-23",
+    "added": "2026-12-26",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "מודלי שפה מקבלים קודי ICD בדויים כמעט כמו אמיתיים ונשענים על קיצורי דרך ברמת הקטגוריה",
+    "titleSrc": "Close Enough to Be Dangerous: Structural Shortcuts Behind Large Language Models' Knowledge of ICD Codes",
+    "summary": "המחקר מצמיד קודי ICD אמיתיים לגרסאות דמויות עם תת-חלוקות בדויות, ומצא שמודלים מקבלים אותן כמעט באותה מידה. ניתוח פנימי מצביע על הסתמכות על ייצוג ברמת הקטגוריה ולא ברמת פרטי הקוד, ואמצעי הגנה נפוצים לא תמיד מזהים זאת. התקציר אינו כולל מספרים, זהו פרה-פרינט שלא עבר ביקורת עמיתים, והממצאים על אמצעי ההגנה זהירים.",
+    "url": "https://arxiv.org/abs/2612.40022",
+    "topics": [
+      "research",
+      "ops"
+    ]
+  },
+  {
+    "id": "arxiv-2612-39972-medical-sycophancy-judge-choice",
+    "date": "2026-12-25",
+    "added": "2026-12-26",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "בהערכת חנפנות רפואית של מודלים, זהות המעריך משנה את הציון יותר מבחירת הרובריקה",
+    "titleSrc": "Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation",
+    "summary": "אותן 700 תשובות סומנו כנכונות ב-21.0% עד 73.9% מהמקרים, בהתאם למודל המעריך. במגבלת 256 טוקנים 98.1% מהתשובות נחתכו. נבדק מודל קטן אחד בלבד (Qwen3.5-2B), בלי הערכה של בני אדם, ובפרה-פרינט שלא עבר ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.39972",
+    "topics": [
+      "research",
+      "ethics"
+    ]
   }
 ]
