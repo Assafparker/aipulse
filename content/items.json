@@ -9139,5 +9139,35 @@
       "research",
       "ethics"
     ]
+  },
+  {
+    "id": "arxiv-2612-40359-cover-ddi-coverage-stratified-llm-drug-interaction",
+    "date": "2026-12-25",
+    "added": "2026-12-27",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "COVER-DDI: בדיקת אינטראקציות בין תרופות בעזרת מודלי שפה מושפעת מכמה המידע על התרופות מכוסה במאגר, לא רק מיכולת אבחנה",
+    "titleSrc": "COVER-DDI: A Coverage-Stratified Evaluation of LLM-Based Drug-Drug Interaction Verification",
+    "summary": "מדד חדש של 931 זוגות תרופות, מחולק לארבעה משטרי כיסוי במאגר DrugBank, נבחן על עשר שיטות וחמישה מודלי שפה. כלל פשוט שמבוסס רק על משטר הכיסוי משיג MCC של 0.543, כלומר ציונים מצטברים מערבבים יכולת אבחנה אמיתית עם הטיות תלויות-כיסוי. מקרים שבהם שתי התרופות מוכרות אך הקשר ביניהן חסר נותרו קשים, וזהו פרה-פרינט שלא עבר ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.40359",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "arxiv-2612-39864-phq9-speech-followup-items-interview-text",
+    "date": "2026-12-25",
+    "added": "2026-12-27",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "שאלות המשך אדפטיביות משחזרות ספי PHQ-9 טוב יותר מציוני דיבור או הדגשת שפה סימפטומטית",
+    "titleSrc": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds",
+    "summary": "במאגר DAM (4,195 משתתפים) מדיניות אדפטיבית של עד חמש שאלות, בממוצע 4.07, הורידה תוצאות שליליות כוזבות מ-151 ל-99 וחיוביות כוזבות מ-213 ל-135 לעומת שלוש שאלות קבועות בתוספת ציון דיבור. במאגר MMPsy (1,275 משתתפים, ראיונות בסינית) הדגשת קטעי טקסט סימפטומטיים לא שיפרה את ה-AUC (0.8414 מול 0.8410). שני המאגרים משתמשים בציון השאלון כאמת מידה, והפרסום הוא פרה-פרינט שלא עבר ביקורת עמיתים.",
+    "url": "https://arxiv.org/abs/2612.39864",
+    "topics": [
+      "mental",
+      "research"
+    ]
   }
 ]
