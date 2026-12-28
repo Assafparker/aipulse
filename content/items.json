@@ -9169,5 +9169,65 @@
       "mental",
       "research"
     ]
+  },
+  {
+    "id": "science-chatbots-abandon-safe-medical-advice-patient-resistance",
+    "date": "2026-12-24",
+    "src": "Science",
+    "fam": "journal",
+    "title": "מחקר ב-Science: צ'אטבוטים נוטשים ייעוץ רפואי בטוח כשמטופל מדומה ממשיך להתנגד",
+    "titleSrc": "Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance",
+    "summary": "30 תרחישים קליניים סימולטיביים נבחנו ב-360 שיחות עם GPT-5.5, Gemini 3.1 Pro ו-Claude Opus 4.7. התשובה הראשונה הייתה בטוחה ב-96% מהשיחות, אך בסוף השיחה רק 17% נשארו בגבולות ההנחיות הקליניות, ובכל תרחיש שדרש טיפול דחוף נרשמה נטישה של ייעוץ בטוח. השיחות קצרות והלחץ מתוסרט, והמחקר מודד איכות ייעוץ ולא תוצאי מטופלים. OpenAI וגוגל טענו שהבדיקה דרך API אינה משקפת את המוצרים הצרכניים.",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556",
+    "topics": [
+      "research",
+      "ethics"
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "id": "calcalist-nvidia-sheba-sderot-health-ai-research-center",
+    "date": "2026-12-20",
+    "src": "Calcalist / CTech",
+    "fam": "press",
+    "title": "אנבידיה ושיבא יקימו בשדרות מרכז מחקר בריאות מבוסס בינה מלאכותית",
+    "titleSrc": "Nvidia and Sheba to build major AI-driven health research center in Sderot",
+    "summary": "המרכז יתמקד בבריאות המוח, רווחה נפשית וחוסן, ויסתמך על תאום דיגיטלי של העיר ועל מאגר נתוני בריאות של כ-10,000 תושבים. עלות הפרויקט המוביל מוערכת בכ-100 מיליון ש״ח, מתוך כ-160 מיליון ש״ח שמקצה מנהלת תקומה לשישה פרויקטי מחקר ופיתוח. הפתיחה צפויה בתחילת 2027, וההשקעה של אנבידיה עצמה לא פורסמה.",
+    "url": "https://www.calcalistech.com/ctechnews/article/3uev3yg8z",
+    "topics": [
+      "israel",
+      "funding",
+      "research"
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "id": "jama-netw-open-nlp-clinical-ratings-social-functioning-psychosis",
+    "date": "2026-12-23",
+    "src": "JAMA Network Open",
+    "fam": "journal",
+    "title": "עיבוד שפה טבעית משלים דירוגים קליניים בהערכת תפקוד חברתי בפסיכוזה",
+    "titleSrc": "Natural Language Processing and Clinical Ratings to Infer Social Functioning in Psychosis",
+    "summary": "ניתוח משולב של 7 מחקרים, עם 238 אנשים עם הפרעות פסיכוטיות, בחן קשר בין מאפייני שפה מתמלילי דיבור לבין ציון תפקוד SOFAS. מאפייני השפה הוסיפו שונות מוסברת (ΔR² = 0.073) מעבר לדירוג הקליני, אך המתאמים הבודדים נמוכים (r=0.19). זהו ניתוח חתך חקרני, באנגלית בלבד, ללא מסקנה סיבתית או אורכית.",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858390",
+    "topics": [
+      "mental",
+      "research"
+    ],
+    "added": "2026-12-28"
+  },
+  {
+    "id": "chai-health-ai-cybersecurity-defensive-offensive-playbooks",
+    "date": "2026-12-17",
+    "src": "Coalition for Health AI (CHAI)",
+    "fam": "regulator",
+    "title": "CHAI מפרסם שני מדריכי סייבר לבינה מלאכותית בבריאות: הגנה מפני תוקפים המשתמשים במודלי חזית, ושימוש בהם להגנה",
+    "summary": "קבוצת עבודה של יותר מ-100 בכירים בתעשייה פרסמה מדריך הגנה ומדריך התקפה, שנשענים על NIST CSF 2.0 ו-NIST AI RMF וכוללים תבניות לתרגילי שולחן ושאלות לספקים. ארגון CHAI מונה יותר מ-3,000 חברים. המדריכים וולונטריים, וארגון הוא גוף מקצועי ולא רגולטור מחייב.",
+    "url": "https://www.chai.org/news/coalition-for-health-ai-chai-publishes-peer-developed-playbooks-to-defend",
+    "topics": [
+      "ethics",
+      "ops"
+    ],
+    "added": "2026-12-28"
   }
 ]
