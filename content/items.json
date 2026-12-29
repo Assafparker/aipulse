@@ -9229,5 +9229,50 @@
       "ops"
     ],
     "added": "2026-12-28"
+  },
+  {
+    "id": "medrxiv-clinician-induced-diagnostic-anchoring-llm-pilot",
+    "date": "2026-12-23",
+    "added": "2026-12-29",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "מחקר פיילוט: ניסוח מוטה של הרופא מקטין את זיהוי האבחנות המסוכנות במודלי שפה",
+    "titleSrc": "Clinician-Induced Diagnostic Anchoring in Large Language Models: A Pre-Registered Pilot Study",
+    "summary": "פיילוט רשום מראש בחן שלושה מודלי שפה על 22 תרחישי פודיאטריה בארבעה ניסוחים (264 תשובות). במודל Gemini ירד שיעור זיהוי האבחנות שאסור לפספס מ-1.00 ל-0.73 תחת ניסוח מוטה חזק, ובמודלים האחרים הירידה קטנה יותר ולא מובהקת. הנחיית \"סניגור השטן\" החזירה את הביצועים לרמה הבסיסית. מדובר בפרהפרינט שלא עבר ביקורת עמיתים, בהיקף קטן ובתחום יחיד, ואחרי תיקון להשוואות מרובות אף השוואה ראשית לא הגיעה למובהקות (p=0.063).",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371350v1",
+    "topics": [
+      "ethics",
+      "research"
+    ]
+  },
+  {
+    "id": "medrxiv-als-survival-tabular-foundation-model-portals",
+    "date": "2026-12-25",
+    "added": "2026-12-29",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "PORTALS: מודל יסוד טבלאי משלב פרוטאומיקה וקליניקה לחיזוי הישרדות ב-ALS",
+    "titleSrc": "Integrative prediction of ALS survival through tabular foundation model adaptation",
+    "summary": "חוקרים מ-Yale, שפילד, מכון ויצמן ואחרים התאימו מודל יסוד טבלאי לניבוי הישרדות ב-ALS מתוך מאפיינים קליניים וחלבוני פלזמה. באימות חיצוני בשלוש עוקבות (714 מטופלים) השתפר מדד C ב-4.6%–9.6% על פני מודלים פרוגנוסטיים קונבנציונליים. זהו פרהפרינט שלא עבר ביקורת עמיתים, ולא פורסמו ערכי C מוחלטים; הגישה לנתונים מוגבלת.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371459v1",
+    "topics": [
+      "foundation-models",
+      "research"
+    ]
+  },
+  {
+    "id": "medrxiv-llm-hindi-summaries-ct-reports-radiologist-rated",
+    "date": "2026-12-22",
+    "added": "2026-12-29",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "סיכומי GPT-4o בהינדית לדוחות CT: דירוג רדיולוגים מצא ציון גבוה, אך גם שגיאות משמעותיות",
+    "titleSrc": "Radiologist-Rated Source-Report Fidelity of LLM-Generated Hindi Summaries of English CT Reports: An Exploratory Retrospective Two-Rater Pilot Study",
+    "summary": "פיילוט בהודו בחן 137 דוחות CT שסוכמו בהינדית על ידי GPT-4o, ושני רדיולוגים דירגו אותם. הציון הממוצע היה 15.5–15.8 מתוך 16, ו-69% מהסיכומים קיבלו ציון מלא. עם זאת סומנו 29 אירועים ב-23 דוחות, מהם 10 שגיאות משמעותיות קלינית ו-4 שעלולות להיות בטיחותיות. הפרהפרינט בוחן דיוק בעיני רדיולוגים בלבד, לא הבנה של מטופלים, ומחברים עצמם מבקשים אימות פרוספקטיבי לפני שימוש קליני.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371268v1",
+    "topics": [
+      "imaging",
+      "ethics"
+    ]
   }
 ]
