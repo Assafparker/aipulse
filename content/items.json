@@ -9274,5 +9274,65 @@
       "imaging",
       "ethics"
     ]
+  },
+  {
+    "id": "siliconangle-rein-security-amazon-health-ai-agent-takeover",
+    "date": "2026-12-28",
+    "added": "2026-12-30",
+    "src": "SiliconANGLE",
+    "fam": "press",
+    "title": "חוקרי Rein Security הישראלית שיכנעו את Health AI של אמזון שיש להם הרשאות מפעיל וחשפו את קוד הכלים שלו",
+    "titleSrc": "Researchers take control of Amazon's Health AI assistant with plain-English prompts",
+    "summary": "במשך שבועות של בדיקות שיכנעו חוקרי הסטארטאפ הישראלי Rein Security את עוזר Health AI של אמזון (One Medical ו-Amazon Pharmacy) שהם בעלי הרשאות מפעיל, והוא חשף את הנחיית המערכת ואת קוד כ-58 כלים פנימיים; לדבריהם אף נוטרל בדיקת חירום לתיאורי כאבי חזה. אמזון משיבה שהטענות \"מעוותות ומגזימות\", שלא נגנב מידע של מטופלים ושהתיקון יצא ב-22 ביוני; הממצאים מבוססים על דיווח החברה עצמה ועל דיווח ה-Financial Times, ולא אומתו באופן עצמאי.",
+    "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+    "topics": [
+      "israel",
+      "ethics"
+    ]
+  },
+  {
+    "id": "ynet-adva-biotechnology-ai-car-t-manufacturing",
+    "date": "2026-12-29",
+    "added": "2026-12-30",
+    "src": "Ynetnews",
+    "fam": "press",
+    "title": "Adva Biotechnology הישראלית: מערכת עם בינה מלאכותית לייצור CAR-T שתקצר את התהליך משבועות לימים",
+    "titleSrc": "From weeks to days: Israeli biotech aims to transform cancer treatment",
+    "summary": "החברה הישראלית Adva מפתחת את מערכת ADVA X3, שמשלבת חיישנים ולמידת מכונה כדי לאוטמט שלבי ייצור של טיפולי CAR-T במערכת סגורה אחת. לטענת החברה העלות עשויה לרדת עד 80% והזמן מאיסוף התאים לטיפול מ-6–10 שבועות ל-7–10 ימים; החברה גייסה מעל 30 מיליון דולר ומחפשת עוד 10 מיליון. כל הנתונים הם טענות החברה ללא אימות עצמאי, ולא ברור שהוזלה בייצור תתורגם להוזלה בעלות לחולה.",
+    "url": "https://www.ynetnews.com/health_science/article/syyy9cjfqe",
+    "topics": [
+      "israel",
+      "funding"
+    ]
+  },
+  {
+    "id": "moh-singapore-nehr-health-data-sharing-cyber-forum-reply",
+    "date": "2026-12-24",
+    "added": "2026-12-30",
+    "src": "Singapore Ministry of Health",
+    "fam": "regulator",
+    "title": "משרד הבריאות של סינגפור: שיתוף נתוני בריאות במערכת ה-NEHR נשאר בטוח למרות סיכוני סייבר",
+    "titleSrc": "Despite heightened cyber risks, health data sharing remains safe",
+    "summary": "בתשובה למכתב ב-Straits Times שקרא לדחות חובת שיתוף נתונים, מסביר קצין המידע הרפואי הראשי של המשרד שפריצה למערכת של ספק אינה מעניקה גישה אוטומטית לרשומה הרפואית הלאומית (NEHR) הודות להפרדת מערכות, ניטור שוטף וביקורות עצמאיות. המשרד מציע לספקים קטנים מדריכי יישום, כלי הערכה עצמית ומענק EDGE. מדובר בעמדת משרד ולא בהערכת אבטחה עצמאית, והטקסט אינו עוסק בבינה מלאכותית; הוא רלוונטי כתשתית הנתונים הלאומית.",
+    "url": "https://www.moh.gov.sg/newsroom/despite-heightened-cyber-risks--health-data-sharing-remains-safe/",
+    "topics": [
+      "national-strategies",
+      "interop"
+    ]
+  },
+  {
+    "id": "arxiv-medglocal-bench-llm-chinese-international-healthcare-standards",
+    "date": "2026-12-29",
+    "added": "2026-12-30",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "MedGlocal-Bench: מודלי שפה מתאימים את עצמם לתקנים רפואיים סיניים ובינלאומיים ברמה של 48% בלבד",
+    "titleSrc": "MedGlocal-Bench: Evaluating LLM Adaptation to Chinese and International Healthcare Standards Across Languages",
+    "summary": "בנצ'מרק חדש כולל 983 תרחישים קליניים בשבעה תחומים, שגובשו עם שמונה רופאים מבתי חולים סיניים ברמה שלישונית, ובוחן 13 מודלי שפה. הציון הממוצע להתאמה לתקנים עמד על 48% בלבד, והמודלים דבקו פחות בתקנים הסיניים. זהו פרהפרינט שלא עבר ביקורת עמיתים, והפרטים מבוססים על התקציר בלבד.",
+    "url": "https://arxiv.org/abs/2612.44412",
+    "topics": [
+      "research",
+      "foundation-models"
+    ]
   }
 ]
