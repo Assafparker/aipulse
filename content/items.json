@@ -9334,5 +9334,35 @@
       "research",
       "foundation-models"
     ]
+  },
+  {
+    "id": "arxiv-turn-weighted-grpo-learning-to-ask-diagnosis",
+    "date": "2026-12-29",
+    "added": "2026-12-31",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "\"מעבר לתלונה הראשית\": אימון עוזר רפואי לשאול שאלות טובות משפר אבחנה גם כשהוא עצמו לא מאבחן",
+    "titleSrc": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
+    "summary": "המחברים, מ-Ant Group, מציעים לשפוט עוזרים רפואיים לפי איכות השאלות שהם שואלים את המטופל ולא רק לפי העצה הסופית, ובונים בנצ'מרק על PreVisit-Core ו-MIMIC-IV עם מטופלים מדומים. שיטת האימון Turn-weighted GRPO שיפרה את ההתאמה של שני מודלי קריאה לאבחנות השחרור ב-5.49 עד 12.45 נקודות מתוך 100. מדובר בפרהפרינט שלא עבר ביקורת עמיתים, עם מטופלים מדומים בלבד, והפרטים מבוססים על התקציר.",
+    "url": "https://arxiv.org/abs/2612.46587",
+    "topics": [
+      "research",
+      "foundation-models"
+    ]
+  },
+  {
+    "id": "arxiv-llms-clinical-relatedness-social-stigma-patient-perceived-control",
+    "date": "2026-12-29",
+    "added": "2026-12-31",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "מודלי שפה משקפים קרבה קלינית וסטיגמה חברתית, לא את תחושת השליטה של המטופלים במחלה",
+    "titleSrc": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
+    "summary": "עשרה מודלי שפה וחמישה מקודדי טקסט התבקשו להשוות בין מצבים רפואיים. ההתאמה לקרבה קלינית הייתה 73.4%–76.8% (סיכוי: 50%), ולסטיגמה חברתית 60.9%–73.0%, אך לתפיסות המטופלים רק 52.6%–57.0%, וכל רווחי הסמך כללו 50%. המחבר מסיק שהנחיית המודל לדבר \"בתפקיד מטופל\" אינה תחליף לנתונים מדווחי-מטופל; זהו פרהפרינט ללא ביקורת עמיתים, והפרטים מהתקציר בלבד.",
+    "url": "https://arxiv.org/abs/2612.46770",
+    "topics": [
+      "research",
+      "ethics"
+    ]
   }
 ]
