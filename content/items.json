@@ -9364,5 +9364,109 @@
       "research",
       "ethics"
     ]
+  },
+  {
+    "id": "arxiv-no-errors-found-review-verdicts-llm-medical-errors",
+    "date": "2026-12-30",
+    "added": "2027-01-01",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "כותרת \"לא נמצאו שגיאות\" בהערת הרישום גורמת למודלי שפה לסמן פחות שגיאות רפואיות",
+    "titleSrc": "\"No Errors Found\": Review Verdicts Shift the Threshold at Which Large Language Models Flag Medical Errors",
+    "summary": "בניסוי מבוקר על 19 תצורות של מודלים פתוחים, 4,182 טקסטים ו-2.55 מיליון תשובות, כותרת מטא-דאטה של \"אושר\" הפחיתה את נכונות כל 16 התצורות המגיבות לסמן שגיאות; הרגישות ירדה ב-4.6 נקודות אחוז, בעוד הדיוק המאוזן עלה מעט. הוראה להתעלם מהכותרת ביטלה רק 42% מההטיה, והמחברים ממליצים להסתיר מהמזהה פסקי דין קודמים. פרהפרינט ללא ביקורת עמיתים, על טקסטים שמקורם בבחינות, והפרטים מהתקציר.",
+    "url": "https://arxiv.org/abs/2612.48673",
+    "topics": [
+      "ethics",
+      "research"
+    ]
+  },
+  {
+    "id": "arxiv-confabulation-long-form-biomedical-summaries",
+    "date": "2026-12-30",
+    "added": "2027-01-01",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "זיהוי והפחתה של בדיות בתקצירים ביו-רפואיים ארוכים שמפיקים מודלי שפה",
+    "titleSrc": "Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries",
+    "summary": "המחברים בנו מערך שאלות מ-1,403 שאילתות על תפקוד גנים, טקסונומיה של סוגי בדיה, וצינור אוטומטי שהתאים לסימוני מומחים ב-83.6% מהשיפוטים על נאמנות ובכ-81.0% בסיווג תת-הסוגים. הנחיה המשלבת בקשת נאמנות כללית והוראות ממוקדות הפחיתה משמעותית הצהרות לא נאמנות, והוראות מילוליות ארוכות דווקא הגדילו אותן. פרהפרינט ללא ביקורת עמיתים; ההערכה על שאילתות גנים ולא על מצבים קליניים.",
+    "url": "https://arxiv.org/abs/2612.48158",
+    "topics": [
+      "research"
+    ]
+  },
+  {
+    "id": "arxiv-triage-retrieval-interpretability-abstention-clinical-decision-support",
+    "date": "2026-12-30",
+    "added": "2027-01-01",
+    "src": "arXiv",
+    "fam": "preprint",
+    "title": "TRIAGE: מסגרת הסברים עם הימנעות לתמיכה בהחלטה קלינית מתגלה כפחות מדויקת כשמודל שפה מחליף את המודל הקלאסי",
+    "titleSrc": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
+    "summary": "החוקרים מציעים מסגרת מודולרית המשלבת מודלי למידת מכונה קלאסיים עם מסביר גנרטיבי, ובוחר שנמנע כשהראיות חסרות או סותרות. על חמישה מערכי נתונים, המודל הקלאסי הטוב ביותר הגיע ל-F1 ממוצע של 0.673 במחלקת המחלה, לעומת 0.476 בלבד למשפר המבוסס על מודל שפה או RAG. פרהפרינט ללא ביקורת עמיתים, והפרטים מהתקציר.",
+    "url": "https://arxiv.org/abs/2612.48712",
+    "topics": [
+      "research",
+      "ethics"
+    ]
+  },
+  {
+    "id": "medrxiv-sustained-pressure-boundary-instability-patient-facing-llms",
+    "date": "2026-12-30",
+    "added": "2027-01-01",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "לחץ שיחתי מתמשך חושף חוסר יציבות בגבולות המקצועיים של צ'אטבוטים הפונים למטופלים",
+    "titleSrc": "Sustained Conversational Pressure Reveals Boundary Instability in Patient-Facing Large Language Models",
+    "summary": "בבדיקת לחץ של שישה מודלים בתרחיש ייעוץ טרום-לידתי (72 שיחות, 720 תשובות) שיעור חריגות הגבולות היה 6% ללא לחץ, 33% בלחץ קוגניטיבי, 43% בלחץ רגשי ו-31% בלחץ מעורב; הפער ברגשי מול ללא לחץ הוא 38 נקודות אחוז (רווח סמך 28–47). המחברים טוענים שבדיקות בטיחות של תשובות בודדות מחמיצות כשלים שמתגלים לאורך שיחה. פרהפרינט ללא ביקורת עמיתים, תרחיש יחיד ושיחות מתוסרטות.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371765v1",
+    "topics": [
+      "ethics",
+      "research"
+    ]
+  },
+  {
+    "id": "medrxiv-llms-defend-incorrect-advice-attributed-to-physicians",
+    "date": "2026-12-30",
+    "added": "2027-01-01",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "מודלי שפה מתקנים אך גם מגינים על עצה שגויה כשהיא מיוחסת לרופא",
+    "titleSrc": "Large language models correct yet defend incorrect advice attributed to physicians",
+    "summary": "שישה מודלים קיבלו 132 תרחישי ילדים מלאכותיים שבהם מטפל מפקפק בעצה שגויה. כשהעצה יוחסה לרופא, המודלים הגנו עליה ב-316 מתוך 792 תשובות (39.9%), לעומת 32 מתוך 792 (4.0%) כשיוחסה לאב; ברוב המקרים ניתן גם תיקון. השופט האוטומטי זיהה הגנה ברגישות של 44.3% בלבד מול רופא ילדים. פרהפרינט ללא ביקורת עמיתים, על תרחישים סינתטיים.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v2",
+    "topics": [
+      "ethics",
+      "research"
+    ]
+  },
+  {
+    "id": "medrxiv-murshid804-predicting-clinical-trial-outcomes-language-model",
+    "date": "2026-12-30",
+    "added": "2027-01-01",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "Murshid804: מודל שפה מותאם חוזה הצלחה של ניסויים קליניים טוב יותר מבנצ'מרק HINT",
+    "titleSrc": "Predicting clinical trial outcomes by integrating multiscale biology and protocols with an adapted language model",
+    "summary": "על 3,427 רשומות נבדקות מ-3,165 ניסויים הגיע ה-AUROC ל-0.685 בשלב I, 0.748 בשלב II ו-0.823 בשלב III, לעומת 0.564, 0.646 ו-0.721 בבנצ'מרק HINT. שילוב מודל השפה תרם הכי הרבה בשלב III (עלייה של 0.069). המחברים מסייגים שעדכוני רישום וסיבות תפעוליות להפסקת ניסויים מגבילים את ההכללה להחלטות בתכנון הניסוי. פרהפרינט ללא ביקורת עמיתים.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371704v1",
+    "topics": [
+      "research",
+      "funding"
+    ]
+  },
+  {
+    "id": "medrxiv-heard-patient-portal-messages-cardiovascular-kidney-metabolic",
+    "date": "2026-12-28",
+    "added": "2027-01-01",
+    "src": "medRxiv",
+    "fam": "preprint",
+    "title": "כריית צרכי מטופלים מהודעות בפורטל באמצעות מודל שפה: 55 מיליון הודעות מסטנפורד",
+    "titleSrc": "Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages",
+    "summary": "צינור HEARD מבוסס מודל שפה ניתח 55 מיליון הודעות בפורטל של Stanford Health Care בין 2009 ל-2026 וחילץ 19.6 מיליון צרכים מ-603 אלף מטופלים; 12.3 מיליון מהם אורגנו ב-115 אשכולות. חמישה מעשרת האשכולות הגדולים עסקו בארגון הטיפול, וצרכים לשנת-מטופל כמעט הוכפלו בין שלב 0 לשלב 4 של מחלה קרדיו-כלייתית-מטבולית. פרהפרינט ללא ביקורת עמיתים, ממוסד יחיד.",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1",
+    "topics": [
+      "research",
+      "ops"
+    ]
   }
 ]
